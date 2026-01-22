@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Révision Complète JETI 2026</title>
+    <style>
+        :root {
+            --primary: #004a99; /* Bleu INSTI */
+            --accent: #f39c12;  /* Orange/Jaune */
+            --bg: #f4f6f9;
+            --text: #333;
+        }
+        body { font-family: 'Segoe UI', system-ui, sans-serif; background-color: var(--bg); color: var(--text); margin: 0; padding: 20px; }
+        
+        .container { max-width: 800px; margin: 0 auto; }
+        
+        /* Header */
+        header { text-align: center; margin-bottom: 30px; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        h1 { color: var(--primary); margin: 0; font-size: 1.8rem; }
+        p.subtitle { color: #666; font-style: italic; margin-top: 5px; }
+
+        /* Controls */
+        .controls { display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap; justify-content: center; }
+        .search-bar { width: 100%; max-width: 400px; padding: 12px; border: 2px solid #ddd; border-radius: 8px; font-size: 16px; outline: none; transition: 0.3s; }
+        .search-bar:focus { border-color: var(--primary); }
+        
+        .filter-btn { background: white; border: 1px solid #ddd; padding: 8px 16px; border-radius: 20px; cursor: pointer; font-weight: 600; color: #555; transition: 0.2s; }
+        .filter-btn:hover, .filter-btn.active { background: var(--primary); color: white; border-color: var(--primary); }
+
+        /* Questions List */
+        .question-card { background: white; margin-bottom: 12px; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 4px rgba(0,0,0,0.05); transition: transform 0.2s; border-left: 5px solid transparent; }
+        
+        /* Couleur des bordures selon catégorie */
+        .cat-culture { border-left-color: #3498db; }
+        .cat-sport { border-left-color: #2ecc71; }
+        .cat-logique { border-left-color: #9b59b6; }
+        .cat-technique { border-left-color: #e74c3c; }
+
+        .question-header { padding: 15px 20px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; user-select: none; }
+        .question-header:hover { background-color: #f9f9f9; }
+        
+        .badge { font-size: 0.75rem; text-transform: uppercase; padding: 2px 8px; border-radius: 4px; color: white; margin-right: 10px; font-weight: bold; }
+        .bg-culture { background-color: #3498db; }
+        .bg-sport { background-color: #2ecc71; }
+        .bg-logique { background-color: #9b59b6; }
+        .bg-technique { background-color: #e74c3c; }
+
+        .q-text { font-weight: 600; flex-grow: 1; }
+        .toggle-icon { font-size: 12px; color: #999; margin-left: 10px; transition: transform 0.3s; }
+
+        .answer-panel { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; background-color: #ebf5fb; }
+        .answer-content { padding: 15px 20px; color: var(--primary); font-weight: bold; border-top: 1px solid #daeaf5; }
+
+        /* State: Open */
+        .question-card.active .toggle-icon { transform: rotate(180deg); }
+        .question-card.active .answer-panel { max-height: 200px; } /* Ajuster si réponses très longues */
+
+        .stats { text-align: center; margin-top: 20px; color: #888; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>🏆 Révisions JETI 2026</h1>
+        <p class="subtitle">Base de données complète : Culture, Sport, Logique & Technique</p>
+    </header>
+
+    <div class="controls">
+        <input type="text" id="searchInput" class="search-bar" placeholder="🔍 Rechercher un mot clé (ex: Bénin, Football, Piles)..." onkeyup="filterList()">
+    </div>
+    
+    <div class="controls">
+        <button class="filter-btn active" onclick="filterCategory('all')">Tout</button>
+        <button class="filter-btn" onclick="filterCategory('Culture')">🌍 Culture/Actu</button>
+        <button class="filter-btn" onclick="filterCategory('Sport')">⚽ Sport</button>
+        <button class="filter-btn" onclick="filterCategory('Logique')">🧠 Logique</button>
+        <button class="filter-btn" onclick="filterCategory('Technique')">⚙️ Technique</button>
+    </div>
+
+    <div id="questions-container">
+        </div>
+
+    <div class="stats" id="count-display">Chargement...</div>
+</div>
+
+<script>
+    // --- BASE DE DONNÉES COMPLÈTE (EXTRAITE DU FICHIER ET DU GUIDE) ---
+    const allQuestions = [
+        // --- CULTURE GENERALE & ACTUALITE (Fichier quetions.txt) ---
+        { cat: "Culture", q: "Quelle a été la croissance économique du Bénin en 2024 (record depuis 1990) ?", r: "7,5%" },
+        { cat: "Culture", q: "Quel secteur a contribué à la hausse des exportations du Bénin au 1er trimestre 2025 ?", r: "Coton brut (36 points de %)" },
+        { cat: "Culture", q: "Qui a commandé le 3e Groupement de la Garde nationale jusqu'en janvier 2025 ?", r: "Colonel Pascal Tigri" },
+        { cat: "Culture", q: "Quel pilote et Dir. cab. militaire a reçu la plus haute distinction en 2025 ?", r: "Général Bertin BADA" },
+        { cat: "Culture", q: "Qui est la première dirigeante noire de l'OMC reconduite en 2025 ?", r: "Ngozi Okonjo-Iweala" },
+        { cat: "Culture", q: "Qui dirige le ministère de l'Industrie et du Commerce au Bénin depuis 2019 ?", r: "Shadiya Alimatou Assouman" },
+        { cat: "Culture", q: "Quelle ville du Bénin est surnommée la cité des kpetoni ?", r: "Ville de Djougou" },
+        { cat: "Culture", q: "Qui est l'actuel Médiateur de la République au Bénin ?", r: "M. Pascal Essou" },
+        { cat: "Culture", q: "Qui est le Président de la Cour Constitutionnelle du Bénin (2025) ?", r: "Cossi Dorothé Sossa" },
+        { cat: "Culture", q: "Quel est le nom de l'opération militaire au Nord du Bénin ?", r: "Opération Mirador" },
+        { cat: "Culture", q: "Combien de Trésors Royaux la France a-t-elle restitués en 2021 ?", r: "26 trésors" },
+        
+        // --- QUI SUIS-JE (Mix Guide/Contexte) ---
+        { cat: "Culture", q: "Président élu à 44 ans au Sénégal en 2024, prônant la rupture ?", r: "Bassirou Diomaye Faye" },
+        { cat: "Culture", q: "Homme le plus riche d'Afrique, j'ai une méga-raffinerie au Nigéria ?", r: "Aliko Dangote" },
+        { cat: "Culture", q: "Nommé à la tête du 'DOGE' aux USA en 2025 ?", r: "Elon Musk" },
+        { cat: "Culture", q: "Artiste béninoise aux 5 Grammy Awards (40 ans de carrière) ?", r: "Angélique Kidjo" },
+
+        // --- SPORT (Fichier quetions.txt - Fin du fichier) ---
+        { cat: "Sport", q: "Quelle est l’équipe championne en titre du championnat de basketball béninois ?", r: "Élan Coton BBC" },
+        { cat: "Sport", q: "Quelle est l’équipe championne en titre du championnat Féminin de football Bénin ?", r: "Sam Nelly FC" },
+        { cat: "Sport", q: "Quel joueur Béninois de la CAN2025 évolue à l'ASEC Mimosas ?", r: "Romaric Amoussoun" },
+        { cat: "Sport", q: "Quelle saison Vigueur FC de Lokossa a rejoint la D1 Féminine ?", r: "Saison 2021-2022" },
+        { cat: "Sport", q: "Quel pays a remporté la Coupe du Monde de football 2018 ?", r: "France" },
+        { cat: "Sport", q: "Quelle équipe est championne du monde de football masculin actuellement ?", r: "Argentine" },
+        { cat: "Sport", q: "Quel tournoi de tennis se joue sur terre battue ?", r: "Roland-Garros" },
+        { cat: "Sport", q: "Qui est le meilleur buteur de l’histoire de la Coupe du Monde ?", r: "Miroslav Klose" },
+        { cat: "Sport", q: "Quelle est la ligue de basket la plus prestigieuse au monde ?", r: "La NBA" },
+        { cat: "Sport", q: "Quel club est surnommé “Les Red Devils” ?", r: "Manchester United" },
+        { cat: "Sport", q: "Quel sport utilise un palet ?", r: "Le hockey sur glace" },
+        { cat: "Sport", q: "Combien de points rapporte une victoire en Formule 1 ?", r: "25 points" },
+        { cat: "Sport", q: "Quelle écurie est la plus titrée en Formule 1 ?", r: "Ferrari" },
+        { cat: "Sport", q: "Quel club joue au stade Camp Nou ?", r: "FC Barcelone" },
+
+        // --- LOGIQUE & MATHS (Guide de l'Auditeur) ---
+        { cat: "Logique", q: "Un bus : 50 passagers, 10 descendent, 5 montent. Combien arrivent ?", r: "45 personnes" },
+        { cat: "Logique", q: "Tension totale de 4 piles de 1,5V en série ?", r: "6V" },
+        { cat: "Logique", q: "Si 5 ouvriers font un puits en 10j, combien de jours pour 10 ouvriers ?", r: "5 jours" },
+        { cat: "Logique", q: "Combien de temps pour 3 allers-retours si un aller simple fait 8 min ?", r: "48 minutes" },
+        { cat: "Logique", q: "Pourcentage de filles dans un groupe de 3 garçons et 1 fille ?", r: "25%" },
+        { cat: "Logique", q: "Combien de matchs pour 4 équipes (chacune joue contre les autres) ?", r: "6 matchs" },
+
+        // --- TECHNIQUE & INSTI (Guide de l'Auditeur) ---
+        { cat: "Technique", q: "Que signifie ERSE ?", r: "Énergies Renouvelables et Systèmes Énergétiques" },
+        { cat: "Technique", q: "Quelle filière s'occupe de la Maintenance Industrielle ?", r: "MSY-MI" },
+        { cat: "Technique", q: "Organe de l'UNST qui organise la JETI ?", r: "Le BSFE-INSTI" },
+        { cat: "Technique", q: "Définition de l'acronyme GC ?", r: "Génie Civil" },
+        { cat: "Technique", q: "Définition de l'acronyme GMP ?", r: "Génie Mécanique et Productique" }
+    ];
+
+    const container = document.getElementById('questions-container');
+    const countDisplay = document.getElementById('count-display');
+
+    // Fonction d'affichage
+    function renderList(questions) {
+        container.innerHTML = "";
+        questions.forEach((item, index) => {
+            // Définir la classe CSS en fonction de la catégorie
+            let badgeClass = "bg-culture";
+            let borderClass = "cat-culture";
+            if(item.cat === "Sport") { badgeClass = "bg-sport"; borderClass = "cat-sport"; }
+            if(item.cat === "Logique") { badgeClass = "bg-logique"; borderClass = "cat-logique"; }
+            if(item.cat === "Technique") { badgeClass = "bg-technique"; borderClass = "cat-technique"; }
+
+            const div = document.createElement('div');
+            div.className = `question-card ${borderClass}`;
+            div.innerHTML = `
+                <div class="question-header" onclick="toggleCard(this)">
+                    <span class="badge ${badgeClass}">${item.cat}</span>
+                    <span class="q-text">${index + 1}. ${item.q}</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="answer-panel">
+                    <div class="answer-content">✅ ${item.r}</div>
+                </div>
+            `;
+            container.appendChild(div);
+        });
+        countDisplay.innerText = `${questions.length} question(s) affichée(s)`;
+    }
+
+    // Fonction Accordéon
+    function toggleCard(header) {
+        const card = header.parentElement;
+        card.classList.toggle('active');
+    }
+
+    // Fonction de Recherche
+    function filterList() {
+        const text = document.getElementById('searchInput').value.toLowerCase();
+        const filtered = allQuestions.filter(item => 
+            item.q.toLowerCase().includes(text) || 
+            item.r.toLowerCase().includes(text)
+        );
+        renderList(filtered);
+    }
+
+    // Fonction de Filtre par bouton
+    function filterCategory(cat) {
+        // Gestion des boutons actifs
+        document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+        event.target.classList.add('active');
+
+        if(cat === 'all') {
+            renderList(allQuestions);
+        } else {
+            const filtered = allQuestions.filter(item => item.cat === cat);
+            renderList(filtered);
+        }
+    }
+
+    // Init
+    renderList(allQuestions);
+
+</script>
+
+</body>
+</html>
