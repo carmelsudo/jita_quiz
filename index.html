@@ -36,7 +36,7 @@
         .cat-sport { border-left-color: #2ecc71; }
         .cat-logique { border-left-color: #9b59b6; }
         .cat-technique { border-left-color: #e74c3c; }
-
+        .cat-litterature { border-left-color: #e7c83c; }
         .question-header { padding: 15px 20px; cursor: pointer; display: flex; flex-direction: column;  align-items: space-between; user-select: none; }
         .question-header:hover { background-color: #f9f9f9; }
         
@@ -45,7 +45,7 @@
         .bg-sport { background-color: #2ecc71; }
         .bg-logique { background-color: #9b59b6; }
         .bg-technique { background-color: #e74c3c; }
-
+        .bg-litterature { background-color: #e7c83c; }
         .q-text { font-size: smaller; flex-grow: 1; }
         .toggle-icon { font-size: 12px; color: #999; margin-left: 10px; transition: transform 0.3s; }
 
@@ -73,10 +73,10 @@
     
     <div class="controls">
         <button class="filter-btn active" onclick="filterCategory('all')">Tout</button>
-        <button class="filter-btn" onclick="filterCategory('Culture')">🌍 Culture/Actu</button>
-        <button class="filter-btn" onclick="filterCategory('Sport')">⚽ Sport</button>
-        <button class="filter-btn" onclick="filterCategory('Logique')">🧠 Logique</button>
-        <button class="filter-btn" onclick="filterCategory('Technique')">⚙️ Technique</button>
+        <button class="filter-btn" onclick="filterCategory('Culture Générale et Actualité')">🌍 Culture/Actu</button>
+        <button class="filter-btn" onclick="filterCategory('Sports')">⚽ Sport</button>
+        <button class="filter-btn" onclick="filterCategory('Logique & Mathématiques')">🧠 Logique & Mathématiques</button>
+        <button class="filter-btn" onclick="filterCategory('Sciences et Technologies')">⚙️ Sciences et Technologies</button>
     </div>
 
     <div id="questions-container">
@@ -2020,10 +2020,10 @@
             // Définir la classe CSS en fonction de la catégorie
             let badgeClass = "bg-culture";
             let borderClass = "cat-culture";
-            if(item.cat === "Sport") { badgeClass = "bg-sport"; borderClass = "cat-sport"; }
-            if(item.cat === "Logique") { badgeClass = "bg-logique"; borderClass = "cat-logique"; }
-            if(item.cat === "Technique") { badgeClass = "bg-technique"; borderClass = "cat-technique"; }
-
+            if(item.cat === "Sports") { badgeClass = "bg-sport"; borderClass = "cat-sport"; }
+            if(item.cat === "Logique & Mathématiques") { badgeClass = "bg-logique"; borderClass = "cat-logique"; }
+            if(item.cat === "Sciences et Technologies") { badgeClass = "bg-technique"; borderClass = "cat-technique"; }
+            if(item.cat === "Littérature et Langues") { badgeClass = "bg-litterature"; borderClass = "cat-litterature"; }
             const div = document.createElement('div');
             div.className = `question-card ${borderClass}`;
             div.innerHTML = `
