@@ -37,16 +37,16 @@
         .cat-logique { border-left-color: #9b59b6; }
         .cat-technique { border-left-color: #e74c3c; }
 
-        .question-header { padding: 15px 20px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; user-select: none; }
+        .question-header { padding: 15px 20px; cursor: pointer; display: flex; flex-direction: column;  align-items: space-between; user-select: none; }
         .question-header:hover { background-color: #f9f9f9; }
         
-        .badge { font-size: 0.75rem; text-transform: uppercase; padding: 2px 8px; border-radius: 4px; color: white; margin-right: 10px; font-weight: bold; }
+        .badge { font-size: 0.75rem; text-transform: uppercase; padding: 2px 8px; border-radius: 4px; color: white; margin-right: 10px; font-weight: bold; width: fit-content; margin-bottom: 8px;}
         .bg-culture { background-color: #3498db; }
         .bg-sport { background-color: #2ecc71; }
         .bg-logique { background-color: #9b59b6; }
         .bg-technique { background-color: #e74c3c; }
 
-        .q-text { font-weight: 600; flex-grow: 1; }
+        .q-text { font-size: smaller; flex-grow: 1; }
         .toggle-icon { font-size: 12px; color: #999; margin-left: 10px; transition: transform 0.3s; }
 
         .answer-panel { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; background-color: #ebf5fb; }
@@ -89,7 +89,7 @@
     // --- BASE DE DONNÉES COMPLÈTE (EXTRAITE DU FICHIER ET DU GUIDE) ---
     const allQuestions = [
         // --- CULTURE GENERALE & ACTUALITE (Fichier quetions.txt) ---
-        { "cat": "Culture Générale ", "q": "Quelle a été la croissance économique du Bénin en 2024, son niveau le plus haut depuis 1990 ?", "r": "7,5%" },
+  { "cat": "Culture Générale ", "q": "Quelle a été la croissance économique du Bénin en 2024, son niveau le plus haut depuis 1990 ?", "r": "7,5%" },
   { "cat": "Culture Générale ", "q": "Quel secteur a principalement contribué à la hausse des exportations du Bénin au premier trimestre 2025, représentant 36 points de pourcentage ?", "r": "Coton brut" },
   { "cat": "Culture Générale ", "q": "Âgé d'une quarantaine d'années, qui a commandé le 3e Groupement inter-armes de la Garde nationale jusqu'en janvier 2025 avant le putsch ?", "r": "Colonel Pascal Tigri" },
   { "cat": "Culture Générale ", "q": "Quel pilote et Directeur du cabinet militaire du Président a reçu la plus haute distinction militaire béninoise en 2025 ?", "r": "Général Bertin BADA" },
@@ -114,8 +114,8 @@
   { "cat": "Culture Générale ", "q": "Quel organe technique est chargé de la gestion du registre national des personnes physiques ?", "r": "L'ANIP (Agence Nationale d'Identification des Personnes)" },
   { "cat": "Culture Générale ", "q": "En août 2025, un sommet historique s'est tenu à Anchorage (Alaska) pour discuter de l'avenir du conflit ukrainien. Quels sont les deux seuls chefs d'État qui se sont rencontrés lors de ce tête-à-tête, sans les autres acteurs du conflit ?", "r": "Donald Trump (USA) et Vladimir Poutine" },
   { "cat": "Culture Générale ", "q": "Quels sont les pays dont les noms forment l'acronyme BRICS (Dans l'ordre svp) ?", "r": "Brazil, Russia, India, China, South Africa" },
-  { "cat": "Culture Générale ", "q": "Quel a été le résultat de la tentative de coup d'État au Bénin en décembre 2025, annoncée puis déjouée selon le ministre de l'Intérieur ?", "r": "Déjouée par les forces" },
-  { "cat": "Culture Générale ", "q": "Quel pays africain a accueilli le premier sommet du G20 sur le sol africain en 2025 ?", "r": "Afrique du" },
+  { "cat": "Culture Générale ", "q": "Quel a été le résultat de la tentative de coup d'État au Bénin en décembre 2025, annoncée puis déjouée selon le ministre de l'Intérieur ?", "r": "Déjouée par les forces loyalistes" },
+  { "cat": "Culture Générale ", "q": "Quel pays africain a accueilli le premier sommet du G20 sur le sol africain en 2025 ?", "r": "Afrique du sud" },
   { "cat": "Culture Générale ", "q": "De combien de lits est doté le centre hospitalier universitaire de Calavi ?", "r": "416 lits" },
   { "cat": "Culture Générale ", "q": "Quelle est la capitale administrative du Bénin, bien que Cotonou soit la capitale économique ?", "r": "" },
   { "cat": "Culture Générale ", "q": "Qui est l'actuel président du Bénin, réélu en 2021 et dont le mandat s'étend jusqu'en 2026, au cœur des débats sur la stabilité politique en 2025 ?", "r": "Patrice" },
@@ -135,7 +135,7 @@
   { "cat": "Qui suis-je ?", "q": "Ancien négociateur du Brexit et figure de la droite, j'ai été nommé Premier ministre par Emmanuel Macron en septembre 2024. Qui suis-je ?", "r": "Michel" },
   { "cat": "Qui suis-je ?", "q": "Ministre des Affaires étrangères du Bénin, je suis en première ligne en 2024 et 2025 pour gérer les crises diplomatiques régionales, notamment le dossier complexe de l'exportation du pétrole nigérien via le port de Sèmè-Kpodji. Qui suis-je ?", "r": "Olushegun Adjadi" },
   { "cat": "Qui suis-je ?", "q": "Militaire de carrière, je suis le président de la transition au Mali. En 2024, avec mes homologues du Burkina Faso et du Niger, j'ai scellé le retrait de nos pays de la CEDEAO pour diriger la Confédération de l'Alliance des États du Sahel (AES). Qui suis-je ?", "r": "Assimi" },
-  { "cat": "Qui suis-je ?", "q": "Légende de la musique béninoise et mondiale, j'ai célébré mes 40 ans de carrière. Détentrice de 5 Grammy Awards, je continue de porter la voix de l'Afrique dans les plus grandes instances internationales. Qui suis-je ?", "r": "Angélique" },
+  { "cat": "Qui suis-je ?", "q": "Légende de la musique béninoise et mondiale, j'ai célébré mes 40 ans de carrière. Détentrice de 5 Grammy Awards, je continue de porter la voix de l'Afrique dans les plus grandes instances internationales. Qui suis-je ?", "r": "Angélique Kidjo" },
   { "cat": "Qui suis-je ?", "q": "Soutien massif de Donald Trump en 2024, j'ai été nommé début 2025 à la tête d'un nouveau \"Département de l'efficacité gouvernementale\" aux États-Unis, tout en dirigeant Tesla, X (Twitter) et SpaceX. Qui suis-je ?", "r": "Elon" },
   { "cat": "Qui suis-je ?", "q": "Je suis un pays dont Dakha est la capitale, mais je ne suis pas situé en Afrique. Qui suis-je ?", "r": "Bangladesh" },
   { "cat": "Qui suis-je ?", "q": "Je suis la première femme à devenir présidente de la Namibie, investie en 2025 après une élection historique marquant un tournant pour l'égalité des genres en Afrique australe. Qui suis-je ?", "r": "Netumbo" },
@@ -271,24 +271,24 @@
   { "cat": "Histoire et Géographie", "q": "Quel pays d'Afrique de l'Ouest a obtenu son indépendance le 2 octobre 1958, premier pays francophone ?", "r": "La Guinée" },
   { "cat": "Histoire et Géographie", "q": "Quelle est la capitale du Nigeria, voisin du Bénin ?", "r": "Abuja" },
   { "cat": "Histoire et Géographie", "q": "Quel pays africain premier à obtenu son indépendance en 1957 ?", "r": "Le" },
-  { "cat": "Histoire et Géographie", "q": "Quelle est la capitale de la France, ancien colonisateur du Bénin ?", "r": "" },
-  { "cat": "Histoire et Géographie", "q": "Quelle ressource minière domine l'économie de l'Afrique du Sud ?", "r": "" },
-  { "cat": "Histoire et Géographie", "q": "Quelle est la capitale du Ghana ?", "r": "" },
+  { "cat": "Histoire et Géographie", "q": "Quelle est la capitale de la France, ancien colonisateur du Bénin ?", "r": "Paris" },
+  { "cat": "Histoire et Géographie", "q": "Quelle ressource minière domine l'économie de l'Afrique du Sud ?", "r": "L'or" },
+  { "cat": "Histoire et Géographie", "q": "Quelle est la capitale du Ghana ?", "r": "Accra" },
   { "cat": "Histoire et Géographie", "q": "Quel grand résistant africain de l'Ouest a lutté pendant près de 20 ans contre les Français et les Britanniques, fondant l'empire du Wassoulou (Guinée, Mali, Côte d'Ivoire actuels) ?", "r": "Samori" },
   { "cat": "Histoire et Géographie", "q": "Quelle est la plus grande réserve minérale d'Afrique (en pourcentage mondial) ?", "r": "Les minerais (30% des réserves" },
-  { "cat": "Histoire et Géographie", "q": "Quelle est la capitale du Togo, voisin du Bénin ?", "r": "" },
+  { "cat": "Histoire et Géographie", "q": "Quelle est la capitale du Togo, voisin du Bénin ?", "r": "Lomé" },
   { "cat": "Histoire et Géographie", "q": "Quels sont les pays limitrophes du Bénin ?", "r": "Burkina Faso, Niger, Nigeria," },
-  { "cat": "Histoire et Géographie", "q": "Quelle ressource minière est exploitée à Perma et Natitingou au Bénin ?", "r": "Le" },
-  { "cat": "Histoire et Géographie", "q": "Quel climat caractérise la majeure partie du Bénin méridional ?", "r": "Climat tropical" },
-  { "cat": "Histoire et Géographie", "q": "Quel parc national au Nord du Bénin est riche en faune ?", "r": "Le Parc Pendjari ou le complexe" },
-  { "cat": "Histoire et Géographie", "q": "Quelle est la capitale de l'Algérie ?", "r": "" },
-  { "cat": "Histoire et Géographie", "q": "Quel pays d'Afrique produit le plus de cacao au monde ?", "r": "La Côte" },
+  { "cat": "Histoire et Géographie", "q": "Quelle ressource minière est exploitée à Perma et Natitingou au Bénin ?", "r": "Le calcaire" },
+  { "cat": "Histoire et Géographie", "q": "Quel climat caractérise la majeure partie du Bénin méridional ?", "r": "Climat humide tropical" },
+  { "cat": "Histoire et Géographie", "q": "Quel parc national au Nord du Bénin est riche en faune ?", "r": "Le Parc Pendjari ou le complexe w" },
+  { "cat": "Histoire et Géographie", "q": "Quelle est la capitale de l'Algérie ?", "r": "Alger" },
+  { "cat": "Histoire et Géographie", "q": "Quel pays d'Afrique produit le plus de cacao au monde ?", "r": "La Côte d'ivoire" },
    //technologie
-   { "cat": "Technologies", "q": "En quelle année le téléphone a-t-il été inventé et par qui ?", "r": "En 1876 par Alexander Graham" },
-  { "cat": "Technologies", "q": "Quel matériau est à la base des composants électroniques modernes ?", "r": "Le" },
-  { "cat": "Technologies", "q": "Comment les ordinateurs communiquent-ils sur Internet à l'échelle mondiale ?", "r": "Grâce à la commutation de" },
+   { "cat": "Technologies", "q": "En quelle année le téléphone a-t-il été inventé et par qui ?", "r": "En 1876 par Alexander Graham Bell" },
+  { "cat": "Technologies", "q": "Quel matériau est à la base des composants électroniques modernes ?", "r": "Le silicium" },
+  { "cat": "Technologies", "q": "Comment les ordinateurs communiquent-ils sur Internet à l'échelle mondiale ?", "r": "Grâce à la commutation de paquets" },
   { "cat": "Technologies", "q": "Qui a inventé l'imprimerie moderne et en quelle année ?", "r": "Johannes Gutenberg vers" },
-  { "cat": "Technologies", "q": "Quelle innovation industrielle introduite en 1913 a transformé la production de masse ?", "r": "La chaîne de montage (Henry" },
+  { "cat": "Technologies", "q": "Quelle innovation industrielle introduite en 1913 a transformé la production de masse ?", "r": "La chaîne de montage (Henry Ford)" },
   { "cat": "Technologies", "q": "À quoi sert un microprocesseur dans un appareil électronique ?", "r": "À traiter les" },
   { "cat": "Technologies", "q": "Pourquoi l'énergie solaire est-elle très utilisée en Afrique ?", "r": "À cause de l'ensoleillement" },
   { "cat": "Technologies", "q": "Quel dispositif transforme l'énergie mécanique en énergie électrique ?", "r": "" },
