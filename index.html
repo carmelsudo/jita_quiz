@@ -88,303 +88,1926 @@
 <script>
     // --- BASE DE DONNÉES COMPLÈTE (EXTRAITE DU FICHIER ET DU GUIDE) ---
     const allQuestions = [
-        // --- CULTURE GENERALE & ACTUALITE (Fichier quetions.txt) ---
-  { "cat": "Culture Générale ", "q": "Quelle a été la croissance économique du Bénin en 2024, son niveau le plus haut depuis 1990 ?", "r": "7,5%" },
-  { "cat": "Culture Générale ", "q": "Quel secteur a principalement contribué à la hausse des exportations du Bénin au premier trimestre 2025, représentant 36 points de pourcentage ?", "r": "Coton brut" },
-  { "cat": "Culture Générale ", "q": "Âgé d'une quarantaine d'années, qui a commandé le 3e Groupement inter-armes de la Garde nationale jusqu'en janvier 2025 avant le putsch ?", "r": "Colonel Pascal Tigri" },
-  { "cat": "Culture Générale ", "q": "Quel pilote et Directeur du cabinet militaire du Président a reçu la plus haute distinction militaire béninoise en 2025 ?", "r": "Général Bertin BADA" },
-  { "cat": "Culture Générale ", "q": "Parmi les leaders noirs influents en économie mondiale, Qui est la première dirigeante noire de l'histoire de l'OMC ayant pris fonction en 2021 et reconduite en 2025 ?", "r": "Ngozi Okonjo-Iweala" },
-  { "cat": "Culture Générale ", "q": "Diplômée de l'Université de Tours et de l'École Supérieure d'Assurance de Paris, qui dirige le ministère de l'Industrie et du Commerce au Bénin depuis 2019, après avoir été DG du Groupe OLEA Bénin et experte en assurance internationale ?", "r": "Shadiya Alimatou Assouman" },
-  { "cat": "Culture Générale ", "q": "Quelle ville du Bénin est surnommée la cité des kpetoni ?", "r": "Ville de Djougou" },
-  { "cat": "Culture Générale ", "q": "Je suis une comédienne et créatrice de contenu ivoirienne. J'ai lutté publiquement contre le cancer en 2024-2025. Épouse d'un chanteur célèbre, je m'éteins le 3 décembre 2025 à Abidjan. Qui suis-je ?", "r": "Nadiya" },
-  { "cat": "Culture Générale ", "q": "Comment se nomme l'opération militaire lancée par les Forces Armées Béninoises (FAB) pour lutter contre les incursions terroristes dans les départements de l'Alibori et de l'Atacora ?", "r": "L'Opération" },
-  { "cat": "Culture Générale ", "q": "Quel complexe industriel situé près de Cotonou, devenu le fer de lance de la transformation locale (coton, soja, noix de cajou), a inauguré de nouvelles usines textiles en 2025 ?", "r": "La GDIZ (Zone Industrielle de" },
-  { "cat": "Culture Générale ", "q": "En quelle année précise a été votée la révision constitutionnelle ayant instauré le poste de \"Vice-Président\" au Bénin, poste qui sera à nouveau pourvu en 2026 ?", "r": "2019 (Loi du 7 novembre" },
-  { "cat": "Culture Générale ", "q": "Qui est l'actuel Médiateur de la République au Bénin ?", "r": "M. Pascal Essou" },
-  { "cat": "Culture Générale ", "q": "Qui a été le premier secrétaire exécutif SE de la capitale économique du Bénin lors de la mise en œuvre de la réforme des collectivités locales et la décentralisation ?", "r": "Monsieur Nestor Bossou Manonwomeh" },
-  { "cat": "Culture Générale ", "q": "Quel virus a fait l'objet d'une urgence de santé mondiale déclarée par l'OMS en 2025 ?", "r": "MPOX / Variole du singe" },
-  { "cat": "Culture Générale ", "q": "Quel est le nom du pape élu le mai 2025 lors d'un conclave historique, premier souverain pontife d'origine Américaine depuis des siècles ?", "r": "Pape Léon XVI" },
-  { "cat": "Culture Générale ", "q": "Quel est le nom de la monnaie unique que la CEDEAO projette de lancer ?", "r": "Eco" },
-  { "cat": "Culture Générale ", "q": "Je suis la première femme présidente de Tanzanie, réélue avec 98% des voix en 2025. J'ai justifié les exécutions par les forces de sécurité contre des opposants lors des troubles post-électoraux à Dar es Salaam. Qui suis-je ?", "r": "Samia Suluhu" },
-  { "cat": "Culture Générale ", "q": "Première femme à diriger le Ministère de l'Économie et des Finances en 2011, elle dirige le ministère du travail et de la fonction publique depuis Avril 2016, elle s'appelle ?", "r": "Madame Adidjatou Mathis" },
-  { "cat": "Culture Générale ", "q": "En quel mois 2025 des militaires ont-ils annoncé avoir pris le 'contrôle total' de la Guinée-Bissau, suspendu le processus électoral ?", "r": "" },
-  { "cat": "Culture Générale ", "q": "Quelle somme en espèces (1,5 milliard FCFA en sacs de billets) a été remise au colonel Tévoédjrè par Oswald Homeky et Olivier Boko lors du présumé complot contre Patrice Talon, saisie les 6 août et 24 septembre 2024 ?", "r": "1,5 milliard" },
-  { "cat": "Culture Générale ", "q": "Dès son investiture le 20 janvier 2025, quelle organisation onusienne Donald Trump a-t-il officiellement quittée par décret, suspendant au passage tous les financements américains ?", "r": "OMS (Organisation mondiale de la santé)" },
-  { "cat": "Culture Générale ", "q": "En novembre 2021, combien de \"trésors royaux d'Abomey\" la France a-t-elle officiellement restitués au Bénin ?", "r": "26" },
-  { "cat": "Culture Générale ", "q": "Quel organe technique est chargé de la gestion du registre national des personnes physiques ?", "r": "L'ANIP (Agence Nationale d'Identification des Personnes)" },
-  { "cat": "Culture Générale ", "q": "En août 2025, un sommet historique s'est tenu à Anchorage (Alaska) pour discuter de l'avenir du conflit ukrainien. Quels sont les deux seuls chefs d'État qui se sont rencontrés lors de ce tête-à-tête, sans les autres acteurs du conflit ?", "r": "Donald Trump (USA) et Vladimir Poutine" },
-  { "cat": "Culture Générale ", "q": "Quels sont les pays dont les noms forment l'acronyme BRICS (Dans l'ordre svp) ?", "r": "Brazil, Russia, India, China, South Africa" },
-  { "cat": "Culture Générale ", "q": "Quel a été le résultat de la tentative de coup d'État au Bénin en décembre 2025, annoncée puis déjouée selon le ministre de l'Intérieur ?", "r": "Déjouée par les forces loyalistes" },
-  { "cat": "Culture Générale ", "q": "Quel pays africain a accueilli le premier sommet du G20 sur le sol africain en 2025 ?", "r": "Afrique du sud" },
-  { "cat": "Culture Générale ", "q": "De combien de lits est doté le centre hospitalier universitaire de Calavi ?", "r": "416 lits" },
-  { "cat": "Culture Générale ", "q": "Quelle est la capitale administrative du Bénin, bien que Cotonou soit la capitale économique ?", "r": "" },
-  { "cat": "Culture Générale ", "q": "Qui est l'actuel président du Bénin, réélu en 2021 et dont le mandat s'étend jusqu'en 2026, au cœur des débats sur la stabilité politique en 2025 ?", "r": "Patrice" },
-
-    //casse tete
-    { "cat": "Casse-tête", "q": "Thème 1 : Élection américaine 2024 – Indice 1 (40pts) : Ancien Marine, Je suis diplômé de la prestigieuse université de Yale. Avant la politique, j'ai fait fortune dans le capital-risque en Californie sous l'aile du milliardaire Peter", "r": "Vice-président JD Vance (James David Vance)" },
-    { "cat": "Casse-tête", "q": "Thème 2 : Économie numérique – Indice 1 (40pts) : Je suis le pays leader mondial pour le paiement mobile grâce au système", "r": "Le Kenya" },
-    //association
-    { "cat": "Association", "q": "Associez : Elon Musk -> Secrétaire Général de l'ONU / Antonio Guterres -> Dirigeant du \"DOGE\" / Rodri -> Ballon d'Or 2024", "r": "1-B, 2-A, 3-C" },
-  { "cat": "Association", "q": "Associez : Cour Constitutionnelle -> Louis Vlavonou / Assemblée Nationale -> Cossi Dorothé Sossa / Cour Suprême -> Victor Dassi Adossou", "r": "1-B, 2-A, 3-C" },
-  { "cat": "Association", "q": "Associez : Belém (Brésil) -> COP30 / Bakou (Azerbaïdjan) -> COP29 / Afrique du Sud -> Sommet du G20 (2025)", "r": "COP29 - Bakou, COP30 - Belém, G20 - Afrique du Sud" },
-  //qui suije
-  { "cat": "Qui suis-je ?", "q": "Ancien doyen de la faculté de droit et avocat, j'ai été nommé à la tête de la plus haute juridiction du Bénin en 2023. En 2025, mon institution est au cœur des débats sur le Code électoral. Qui suis-je ?", "r": "Cossi Dorothé Sossa (Président de la Cour" },
-  { "cat": "Qui suis-je ?", "q": "Sorti de prison seulement quelques jours avant l'élection présidentielle de mars 2024, j'ai été élu dès le premier tour, devenant à 44 ans le plus jeune président de l'histoire de mon pays. Je prône une rupture", "r": "Bassirou Diomaye" },
-  { "cat": "Qui suis-je ?", "q": "Après une campagne historique marquée par des procès et deux tentatives d'assassinat, j'ai remporté l'élection présidentielle de novembre 2024. J'ai officiellement retrouvé le Bureau Ovale lors de mon investiture le 20 janvier", "r": "Donald" },
-  { "cat": "Qui suis-je ?", "q": "Homme noir le plus riche du monde, j'ai enfin lancé en 2024-2025 la production de carburant dans ma méga-raffinerie près de Lagos. Qui suis-je ?", "r": "Aliko" },
-  { "cat": "Qui suis-je ?", "q": "Ancien négociateur du Brexit et figure de la droite, j'ai été nommé Premier ministre par Emmanuel Macron en septembre 2024. Qui suis-je ?", "r": "Michel" },
-  { "cat": "Qui suis-je ?", "q": "Ministre des Affaires étrangères du Bénin, je suis en première ligne en 2024 et 2025 pour gérer les crises diplomatiques régionales, notamment le dossier complexe de l'exportation du pétrole nigérien via le port de Sèmè-Kpodji. Qui suis-je ?", "r": "Olushegun Adjadi" },
-  { "cat": "Qui suis-je ?", "q": "Militaire de carrière, je suis le président de la transition au Mali. En 2024, avec mes homologues du Burkina Faso et du Niger, j'ai scellé le retrait de nos pays de la CEDEAO pour diriger la Confédération de l'Alliance des États du Sahel (AES). Qui suis-je ?", "r": "Assimi" },
-  { "cat": "Qui suis-je ?", "q": "Légende de la musique béninoise et mondiale, j'ai célébré mes 40 ans de carrière. Détentrice de 5 Grammy Awards, je continue de porter la voix de l'Afrique dans les plus grandes instances internationales. Qui suis-je ?", "r": "Angélique Kidjo" },
-  { "cat": "Qui suis-je ?", "q": "Soutien massif de Donald Trump en 2024, j'ai été nommé début 2025 à la tête d'un nouveau \"Département de l'efficacité gouvernementale\" aux États-Unis, tout en dirigeant Tesla, X (Twitter) et SpaceX. Qui suis-je ?", "r": "Elon" },
-  { "cat": "Qui suis-je ?", "q": "Je suis un pays dont Dakha est la capitale, mais je ne suis pas situé en Afrique. Qui suis-je ?", "r": "Bangladesh" },
-  { "cat": "Qui suis-je ?", "q": "Je suis la première femme à devenir présidente de la Namibie, investie en 2025 après une élection historique marquant un tournant pour l'égalité des genres en Afrique australe. Qui suis-je ?", "r": "Netumbo" },
-  { "cat": "Qui suis-je ?", "q": "Je suis la première femme à occuper le poste de Première ministre au Japon, investie en 2025, marquant un jalon pour les femmes dans la politique asiatique. Qui suis-je ?", "r": "Sanae" }
-    , // logique mathématique
-    { "cat": "Logique & Mathématiques", "q": "Un bus part de Cotonou vers Lokossa avec 50 passagers. À Comé, 10 personnes descendent et 5 montent. Combien de personnes arrivent à Lokossa ?", "r": "45" },
-  { "cat": "Logique & Mathématiques", "q": "Si un étudiant de l'INSTI met 8 minutes pour marcher du portail au bloc de Génie Civil, combien de temps mettra-t-il pour faire l'aller-retour 3 fois ?", "r": "48" },
-  { "cat": "Logique & Mathématiques", "q": "Le département du Mono a le code \"1\". Si on multiplie ce code par le nombre de couleurs du drapeau béninois, quel chiffre obtient-on ?", "r": "" },
-  { "cat": "Logique & Mathématiques", "q": "À Lokossa, un vendeur de jus propose 3 verres pour 500 FCFA. Combien coûtent 12 verres ?", "r": "2000 FCFA" },
-  { "cat": "Logique & Mathématiques", "q": "Si l'INSTI a été intégré à l'Université d'Abomey en 2017, combien d'années d'existence sous ce rattachement fêtera-t-il en 2025 ?", "r": "8" },
-  { "cat": "Logique & Mathématiques", "q": "Un étudiant de Génie Électrique a besoin de 4 piles de 1,5 V pour son projet. S'il les branche en série, quelle est la tension totale obtenue ?", "r": "6 V" },
-  { "cat": "Logique & Mathématiques", "q": "Le mot \"LOKOSSA\" contient combien de voyelles ?", "r": "3" },
-  { "cat": "Logique & Mathématiques", "q": "Si 4 équipes de l'INSTI s'affrontent, et que chaque équipe doit jouer une fois contre toutes les autres, combien de matchs y aura-t-il au total ?", "r": "6" },
-  { "cat": "Logique & Mathématiques", "q": "Un polygone a autant de côtés que le Bénin a de départements divisé par 4. Quel est ce polygone ?", "r": "Un" },
-  { "cat": "Logique & Mathématiques", "q": "Si vous quittez Lokossa à 07h45 pour un trajet de 1h30, à quelle heure arrivez-vous à destination ?", "r": "" },
-  { "cat": "Logique & Mathématiques", "q": "Une équipe de \"Génie en herbe\" est composée de 3 garçons et 1 fille. Quel est le pourcentage de filles dans l'équipe ?", "r": "" },
-  { "cat": "Logique & Mathématiques", "q": "Dans le mot \"BENIN\", quelle est la position de la lettre 'I' dans l'alphabet ?", "r": "" },
-  { "cat": "Logique & Mathématiques", "q": "Si le prix d'un ticket de restaurant universitaire passe de 400 FCFA à 500 FCFA, quelle est l'augmentation en pourcentage ?", "r": "" },
-  { "cat": "Logique & Mathématiques", "q": "Un technicien de maintenance doit visser 12 vis par machine. S'il a 5 machines, combien de vis doit-il manipuler ?", "r": "60" },
-  { "cat": "Logique & Mathématiques", "q": "Si on double la population d'une classe de 25 étudiants de Génie Civil et qu'on en retire 10, combien en reste-t-il ?", "r": "40" },
-  { "cat": "Logique & Mathématiques", "q": "Combien de jours y a-t-il au total dans les mois de Juillet et Août (période de vacances à Lokossa) ?", "r": "62" },
-  { "cat": "Logique & Mathématiques", "q": "Si un groupe de 5 étudiants partage équitablement une prime de 25500 FCFA, combien reçoit chaque étudiant ?", "r": "5100" },
-  { "cat": "Logique & Mathématiques", "q": "Si vous lisez les 20 premières pages d'un manuel technique de 100 pages, quel pourcentage du livre vous reste-t-il à lire ?", "r": "" },
-  { "cat": "Logique & Mathématiques", "q": "Un mur de 10 mètres nécessite 2 couches de peinture. Si un pot couvre 5 mètres par couche, combien de pots faut-il ?", "r": "4" },
-  { "cat": "Logique & Mathématiques", "q": "À Lokossa, si 3 mangues coûtent 100 FCFA, combien de mangues peut-on avoir avec 1000 FCFA ?", "r": "30" },
-  { "cat": "Logique & Mathématiques", "q": "Si l'Union Africaine compte 55 pays et que 20 sont en Afrique de l'Ouest, combien n'y sont pas ?", "r": "35" },
-  { "cat": "Logique & Mathématiques", "q": "Un avion traverse 3 fuseaux horaires vers l'Est. S'il est 12h au départ, quelle heure est-il à l'arrivée (sans compter le temps de vol) ?", "r": "" },
-  { "cat": "Logique & Mathématiques", "q": "Si un investisseur africain place 1 million de FCFA à un taux d'intérêt simple de 10% par an, combien aura-t-il après 2 ans ?", "r": "1200000" },
-  { "cat": "Logique & Mathématiques", "q": "Quelle est la moitié de la moitié de 1000 kilomètres (distance approximative entre certaines capitales) ?", "r": "250" },
-  { "cat": "Logique & Mathématiques", "q": "Si le Nigeria produit 2 millions de barils de pétrole par jour, combien en produit-il en une semaine ?", "r": "14" },
-  { "cat": "Logique & Mathématiques", "q": "Un commerçant achète un pagne à 5000 FCFA et le revend 7500 FCFA. Quel est son bénéfice ?", "r": "2500" },
-  { "cat": "Logique & Mathématiques", "q": "Si 5 ouvriers construisent un puits en 10 jours, combien de temps mettront 10 ouvriers pour le même travail ?", "r": "5" },
-  { "cat": "Logique & Mathématiques", "q": "Quel chiffre obtient-on en multipliant le nombre de roues d'un tricycle par le nombre de pattes d'un dromadaire ?", "r": "12" },
-  { "cat": "Logique & Mathématiques", "q": "Si un athlète court 100 m en 10 secondes, quelle est sa vitesse en mètres par minute ?", "r": "600" },
-  { "cat": "Logique & Mathématiques", "q": "Complétez la suite : 2, 4, 8, 16, ... ?", "r": "" },
-  { "cat": "Logique & Mathématiques", "q": "Si vous avez 3 billets de 5000 FCFA, 2 billets de 2000 FCFA et 1 billet de 1000 FCFA, quelle somme totale avez-vous ?", "r": "20000" },
-  { "cat": "Logique & Mathématiques", "q": "Le mont Kilimandjaro mesure 5895 mètres. Arrondissez ce chiffre à la centaine la plus", "r": "5900" },
-  { "cat": "Logique & Mathématiques", "q": "Un pays africain a une croissance de 5% par an. Si son PIB est de 100 milliards, quel sera-t-il l'année suivante ?", "r": "105" },
-  { "cat": "Logique & Mathématiques", "q": "Si une année est bissextile, combien d'heures compte le mois de février ?", "r": "696" },
-  { "cat": "Logique & Mathématiques", "q": "Quel est le prochain nombre premier après 11 ?", "r": "" },
-  { "cat": "Logique & Mathématiques", "q": "Quel est le résultat de (10*10) + (5*5) ?", "r": "" },
-  { "cat": "Logique & Mathématiques", "q": "Si un gâteau est coupé en 8 parts et que vous en mangez 1/4, combien de parts reste-t-il ?", "r": "6" },
-  { "cat": "Logique & Mathématiques", "q": "Dans une famille, chaque fille a autant de frères que de sœurs, et chaque fils a deux fois plus de sœurs que de frères. Combien y a-t-il d'enfants ?", "r": "7 enfants (4 filles, 3" },
-  { "cat": "Logique & Mathématiques", "q": "Quelle est la racine carrée de 81 ?", "r": "" },
-  { "cat": "Logique & Mathématiques", "q": "Si un stylo et une gomme coûtent 1,10 € et que le stylo coûte 1 € de plus que la gomme, quel est le prix de la gomme ?", "r": "0,05 € (ou 5" },
-  { "cat": "Logique & Mathématiques", "q": "Un nénuphar double de taille chaque jour dans un lac. S'il met 48 jours pour couvrir tout le lac, combien de jours lui faut-il pour en couvrir la moitié ?", "r": "47" },
-  { "cat": "Logique & Mathématiques", "q": "Si 3x = 21, quelle est la valeur de x ?", "r": "" },
-  { "cat": "Logique & Mathématiques", "q": "Combien de faces possède un cube ?", "r": "6" },
-  { "cat": "Logique & Mathématiques", "q": "Si vous lancez deux dés à 6 faces, quelle est la somme minimale que vous pouvez obtenir ?", "r": "" },
-  { "cat": "Logique & Mathématiques", "q": "Un père a 45 ans et son fils 15 ans. Dans combien d'années le père aura-t-il le double de l'âge du fils ?", "r": "15 ans (Le père aura 60 et le fils" },
-  { "cat": "Logique & Mathématiques", "q": "Quelle est la somme des chiffres de 2025 ?", "r": "" },
-  { "cat": "Logique & Mathématiques", "q": "Si un train avance à 120 km/h, combien de kilomètres parcourt-il en 20 minutes ?", "r": "40 km" },
-  { "cat": "Logique & Mathématiques", "q": "Quel est le complément à 100 de 37 ?", "r": "63" },
-  { "cat": "Logique & Mathématiques", "q": "Si un triangle a deux côtés égaux, comment l'appelle-t-on ?", "r": "Un triangle isocèle" },
-  { "cat": "Logique & Mathématiques", "q": "Combien font 1*2*3*0*4*5 ?", "r": "0" },
-  //littérature et langues
-  { "cat": "Littérature et Langues", "q": "Quelle est la valeur de l'imparfait dans : « Chaque matin, il prenait le bus pour l'INSTI » ?", "r": "Imparfait d'habitude" },
-  { "cat": "Littérature et Langues", "q": "Quelle figure de style est utilisée dans : « Le silence criait dans l'amphithéâtre » ?", "r": "Personnification" },
-  { "cat": "Littérature et Langues", "q": "Quel mode verbal est exigé après la locution « bien que » ?", "r": "Le subjonctif" },
-  { "cat": "Littérature et Langues", "q": "Quelle est la fonction grammaticale de « que » dans : « Le livre que j'ai lu » ?", "r": "Pronom relatif COD" },
-  { "cat": "Littérature et Langues", "q": "Quel est le type de proposition dans : « Quand il arrive, le cours commence » ?", "r": "Proposition subordonnée circonstancielle de temps" },
-  { "cat": "Littérature et Langues", "q": "Qu'appelle-t-on des paronymes ?", "r": "Des mots de forme proche mais de sens différent" },
-  { "cat": "Littérature et Langues", "q": "Dans « Il s'en souvient », quelle est la fonction de « en » ?", "r": "Pronom complément d'objet" },
-  { "cat": "Littérature et Langues", "q": "Mettez à la voix passive : « Le professeur corrige les copies »", "r": "Les copies sont corrigées par le" },
-  { "cat": "Littérature et Langues", "q": "Qu'est-ce qu'un pléonasme fautif ?", "r": "Une répétition inutile du" },
-  { "cat": "Littérature et Langues", "q": "Quelle est la valeur grammaticale de « arrivé » dans : « Arrivé à Lokossa, il appela sa famille » ?", "r": "Participe passé employé avec une valeur circonstancielle de" },
-  { "cat": "Littérature et Langues", "q": "Comment appelle-t-on un mot qui possède plusieurs sens ?", "r": "Un mot" },
-  { "cat": "Littérature et Langues", "q": "Avec quel mot le participe passé s'accorde-t-il lorsqu'il est conjugué avec « être » ?", "r": "Avec le" },
-  { "cat": "Littérature et Langues", "q": "Citez un connecteur logique", "r": "Cependant" },
-  { "cat": "Littérature et Langues", "q": "Quelle est la nature grammaticale de « puisque » ?", "r": "Conjonction de" },
-  { "cat": "Littérature et Langues", "q": "Qu'est-ce qu'une phrase injonctive ?", "r": "Une phrase qui exprime un ordre ou un" },
-  { "cat": "Littérature et Langues", "q": "Quel écrivain béninois est considéré comme une figure majeure de la Négritude au Bénin ?", "r": "Paulin" },
-  { "cat": "Littérature et Langues", "q": "Quel écrivain béninois est l'auteur de Crépuscule des temps anciens ?", "r": "Nazi" },
-  { "cat": "Littérature et Langues", "q": "Quel écrivain béninois est l'auteur du roman Un piège sans fin ?", "r": "Olympe" },
-  { "cat": "Littérature et Langues", "q": "Quel intellectuel béninois est connu pour ses travaux philosophiques sur la culture africaine ?", "r": "Paulin" },
-  { "cat": "Littérature et Langues", "q": "À quel genre littéraire appartient une œuvre qui raconte la vie réelle de son auteur ?", "r": "" },
-  { "cat": "Littérature et Langues", "q": "Quel est le genre littéraire dominant de « Une si longue lettre » de Mariama Bâ ?", "r": "Le roman" },
-  { "cat": "Littérature et Langues", "q": "Quel écrivain béninois est originaire du département du Mono ?", "r": "Jean" },
-  { "cat": "Littérature et Langues", "q": "Dans quel genre Jean Pliya s'est-il principalement illustré ?", "r": "Le" },
-  { "cat": "Littérature et Langues", "q": "Quelle langue locale est majoritairement parlée à Lokossa ?", "r": "Le" },
-  { "cat": "Littérature et Langues", "q": "À quelle zone géographique du Bénin le mina est-il principalement rattaché ?", "r": "Le Sud-Ouest du Bénin, notamment le Mono et le" },
-  { "cat": "Littérature et Langues", "q": "Quelle est la langue officielle d'enseignement au Bénin ?", "r": "Le" },
-  { "cat": "Littérature et Langues", "q": "Quel écrivain béninois a largement dénoncé les effets du colonialisme dans ses œuvres ?", "r": "Olympe" },
-  { "cat": "Littérature et Langues", "q": "Quel est le rôle du narrateur omniscient dans un roman ?", "r": "Il connaît les pensées, le passé et l'avenir des" },
-  { "cat": "Littérature et Langues", "q": "Qu'appelle-t-on un registre de langue soutenu ?", "r": "Un niveau de langue formel et" },
-  { "cat": "Littérature et Langues", "q": "Quel terme désigne le contraire de la synonymie ?", "r": "L'antonymie" },
-  { "cat": "Littérature et Langues", "q": "Quelle figure de style repose sur l'exagération ?", "r": "L'hyperbole" },
-  { "cat": "Littérature et Langues", "q": "Quelle œuvre théâtrale de Jean Pliya dénonce les abus de pouvoir ?", "r": "Kondo le" },
-  { "cat": "Littérature et Langues", "q": "Quel écrivain béninois a utilisé le théâtre comme outil d'éducation civique après les indépendances ?", "r": "Jean" },
-  { "cat": "Littérature et Langues", "q": "Qu'est-ce qu'un essai littéraire ?", "r": "Un texte argumentatif exprimant une réflexion" },
-  { "cat": "Littérature et Langues", "q": "Quelle est la différence fondamentale entre auteur et narrateur ?", "r": "L'auteur écrit l'œuvre, le narrateur raconte" },
-  { "cat": "Littérature et Langues", "q": "Que signifie l'expression « tirer le diable par la queue » ?", "r": "Vivre dans la" },
-  { "cat": "Littérature et Langues", "q": "Quelle expression française signifie « agir trop tard » ?", "r": "Arriver après la" },
-  { "cat": "Littérature et Langues", "q": "Quel est l'équivalent français de « Knowledge is power » ?", "r": "Le savoir est une" },
-  { "cat": "Littérature et Langues", "q": "Qu'appelle-t-on une langue nationale au Bénin ?", "r": "Une langue utilisée par une communauté du" },
-  { "cat": "Littérature et Langues", "q": "Dans quelle zone du Bénin le fon est-il principalement parlé ?", "r": "Le Sud et le Centre du" },
-  { "cat": "Littérature et Langues", "q": "Quelle est la différence entre une langue et un dialecte ?", "r": "Le dialecte est une variante locale d'une" },
-  { "cat": "Littérature et Langues", "q": "Quelle figure de style rapproche deux réalités sans outil de comparaison ?", "r": "La" },
-  { "cat": "Littérature et Langues", "q": "Qu'est-ce qu'un champ lexical ?", "r": "Un ensemble de mots liés à un même" },
-  { "cat": "Littérature et Langues", "q": "Quelle langue nationale est majoritairement parlée dans le Sud du Bénin ?", "r": "Le" },
-  { "cat": "Littérature et Langues", "q": "Qu'est-ce qu'un faux ami linguistique ?", "r": "Un mot similaire dans deux langues mais de sens" },
-  { "cat": "Littérature et Langues", "q": "Quelle forme est grammaticalement correcte : « malgré que » ou « bien que » ?", "r": "Bien" },
-  { "cat": "Littérature et Langues", "q": "Quelle est la nature grammaticale de « lentement » ?", "r": "Adverbe de" },
-  { "cat": "Littérature et Langues", "q": "À quoi sert un complément circonstanciel dans une phrase ?", "r": "À préciser les circonstances de" },
-  { "cat": "Littérature et Langues", "q": "Quel écrivain béninois originaire du Mono est connu pour ses essais et son engagement culturel ?", "r": "Richard" },
-  { "cat": "Littérature et Langues", "q": "Quelle est la fonction principale du langage selon la linguistique ?", "r": "La" },
-   //histoire géographie
-   { "cat": "Histoire et Géographie", "q": "Comment s'appelait le Bénin à l'époque coloniale française ?", "r": "Le" },
-  { "cat": "Histoire et Géographie", "q": "En quelle année les Français créent-ils officiellement la colonie du Dahomey et dépendances ?", "r": "En" },
-  { "cat": "Histoire et Géographie", "q": "Quel grand royaume précolonial a donné son nom à la colonie du Dahomey ?", "r": "Le royaume du Danhomè" },
-  { "cat": "Histoire et Géographie", "q": "Quel roi d'Abomey est connu pour sa résistance à la pénétration coloniale française à la fin du XIXe siècle ?", "r": "Le roi" },
-  { "cat": "Histoire et Géographie", "q": "Quel roi autorise les Français à s'établir à Cotonou en 1863 ?", "r": "Le roi Glèlè d'Abomey" },
-  { "cat": "Histoire et Géographie", "q": "Avec quel royaume côtier la France signe-t-elle un premier protectorat en 1863 ?", "r": "Le royaume de Porto-Novo" },
-  { "cat": "Histoire et Géographie", "q": "Quel roi de Porto-Novo est associé au premier protectorat français de 1863 ?", "r": "Le roi Toffa (Toffa 1er)" },
-  { "cat": "Histoire et Géographie", "q": "Au XIXe siècle, quelle activité économique majeure contribue à la puissance du royaume de Dahomey dans ses relations avec les Européens ?", "r": "Le commerce des esclaves" },
-  { "cat": "Histoire et Géographie", "q": "Dans quel siècle le royaume de Dahomey se consolide-t-il comme puissance régionale ?", "r": "Au XVIIe siècle" },
-  { "cat": "Histoire et Géographie", "q": "À quelle date le Dahomey accède-t-il à l'indépendance vis-à-vis de la France ?", "r": "Le 1er août 1960" },
-  { "cat": "Histoire et Géographie", "q": "Quel est le premier président de la République du Dahomey après l'indépendance ?", "r": "Hubert Maga" },
-  { "cat": "Histoire et Géographie", "q": "En quelle année le nom du pays passe-t-il officiellement de « Dahomey » à « République populaire du Bénin » ?", "r": "En 1975" },
-  { "cat": "Histoire et Géographie", "q": "Sous quel président le Dahomey devient-il la République populaire du Bénin ?", "r": "Sous Mathieu Kérékou" },
-  { "cat": "Histoire et Géographie", "q": "Comment appelle-t-on la grande conférence tenue en février 1990 qui marque le tournant démocratique du Bénin ?", "r": "La Conférence nationale des forces vives de la Nation" },
-  { "cat": "Histoire et Géographie", "q": "Qui est le premier président du Bénin élu après la Conférence nationale ?", "r": "Nicéphore Dieudonné Soglo" },
-  { "cat": "Histoire et Géographie", "q": "Quel président a dirigé le Bénin de 2006 à 2016 ?", "r": "Boni Yayi" },
-  { "cat": "Histoire et Géographie", "q": "Quelle est la date de l'indépendance du Bénin ?", "r": "1er août 1960" },
-  { "cat": "Histoire et Géographie", "q": "Que se passe-t-il le 26 octobre 1972 dans l'histoire politique du Dahomey ?", "r": "Un coup d'État militaire mené par Mathieu Kérékou" },
-  { "cat": "Histoire et Géographie", "q": "Quel texte fondamental adopté en décembre 1990 organise encore aujourd'hui la vie politique du Bénin ?", "r": "La Constitution du 11 décembre 1990" },
-  { "cat": "Histoire et Géographie", "q": "À quelle organisation régionale d'Afrique de l'Ouest le Bénin appartient-il ?", "r": "La CEDEAO" },
-  { "cat": "Histoire et Géographie", "q": "Quelle est la capitale politique du Bénin ?", "r": "Porto-Novo" },
-  { "cat": "Histoire et Géographie", "q": "Quelle est la capitale économique du Bénin ?", "r": "Cotonou" },
-  { "cat": "Histoire et Géographie", "q": "Dans quel département se trouve Lokossa, siège de l'INSTI ?", "r": "Le département du Mono" },
-  { "cat": "Histoire et Géographie", "q": "Quelle ressource agricole, appelée « or blanc », est l'une des plus importantes du Bénin ?", "r": "Le coton" },
-  { "cat": "Histoire et Géographie", "q": "Quel grand fleuve coule du Nord au Sud du Bénin ?", "r": "L'Ouémé" },
-  { "cat": "Histoire et Géographie", "q": "Quel pays d'Afrique de l'Ouest a obtenu son indépendance le 2 octobre 1958, premier pays francophone ?", "r": "La Guinée" },
-  { "cat": "Histoire et Géographie", "q": "Quelle est la capitale du Nigeria, voisin du Bénin ?", "r": "Abuja" },
-  { "cat": "Histoire et Géographie", "q": "Quel pays africain premier à obtenu son indépendance en 1957 ?", "r": "Le" },
-  { "cat": "Histoire et Géographie", "q": "Quelle est la capitale de la France, ancien colonisateur du Bénin ?", "r": "Paris" },
-  { "cat": "Histoire et Géographie", "q": "Quelle ressource minière domine l'économie de l'Afrique du Sud ?", "r": "L'or" },
-  { "cat": "Histoire et Géographie", "q": "Quelle est la capitale du Ghana ?", "r": "Accra" },
-  { "cat": "Histoire et Géographie", "q": "Quel grand résistant africain de l'Ouest a lutté pendant près de 20 ans contre les Français et les Britanniques, fondant l'empire du Wassoulou (Guinée, Mali, Côte d'Ivoire actuels) ?", "r": "Samori" },
-  { "cat": "Histoire et Géographie", "q": "Quelle est la plus grande réserve minérale d'Afrique (en pourcentage mondial) ?", "r": "Les minerais (30% des réserves" },
-  { "cat": "Histoire et Géographie", "q": "Quelle est la capitale du Togo, voisin du Bénin ?", "r": "Lomé" },
-  { "cat": "Histoire et Géographie", "q": "Quels sont les pays limitrophes du Bénin ?", "r": "Burkina Faso, Niger, Nigeria," },
-  { "cat": "Histoire et Géographie", "q": "Quelle ressource minière est exploitée à Perma et Natitingou au Bénin ?", "r": "Le calcaire" },
-  { "cat": "Histoire et Géographie", "q": "Quel climat caractérise la majeure partie du Bénin méridional ?", "r": "Climat humide tropical" },
-  { "cat": "Histoire et Géographie", "q": "Quel parc national au Nord du Bénin est riche en faune ?", "r": "Le Parc Pendjari ou le complexe w" },
-  { "cat": "Histoire et Géographie", "q": "Quelle est la capitale de l'Algérie ?", "r": "Alger" },
-  { "cat": "Histoire et Géographie", "q": "Quel pays d'Afrique produit le plus de cacao au monde ?", "r": "La Côte d'ivoire" },
-   //technologie
-   { "cat": "Technologies", "q": "En quelle année le téléphone a-t-il été inventé et par qui ?", "r": "En 1876 par Alexander Graham Bell" },
-  { "cat": "Technologies", "q": "Quel matériau est à la base des composants électroniques modernes ?", "r": "Le silicium" },
-  { "cat": "Technologies", "q": "Comment les ordinateurs communiquent-ils sur Internet à l'échelle mondiale ?", "r": "Grâce à la commutation de paquets" },
-  { "cat": "Technologies", "q": "Qui a inventé l'imprimerie moderne et en quelle année ?", "r": "Johannes Gutenberg vers" },
-  { "cat": "Technologies", "q": "Quelle innovation industrielle introduite en 1913 a transformé la production de masse ?", "r": "La chaîne de montage (Henry Ford)" },
-  { "cat": "Technologies", "q": "À quoi sert un microprocesseur dans un appareil électronique ?", "r": "À traiter les" },
-  { "cat": "Technologies", "q": "Pourquoi l'énergie solaire est-elle très utilisée en Afrique ?", "r": "À cause de l'ensoleillement" },
-  { "cat": "Technologies", "q": "Quel dispositif transforme l'énergie mécanique en énergie électrique ?", "r": "" },
-  { "cat": "Technologies", "q": "Grâce à quelle technologie peut-on se localiser sur Terre ?", "r": "Le" },
-  { "cat": "Technologies", "q": "Quand Internet est-il apparu officiellement ?", "r": "En 1969 avec le projet" },
-  { "cat": "Technologies", "q": "Quel scientifique africain a marqué l'histoire du calcul intensif moderne ?", "r": "Philip Emeagwali (Nigeria," },
-  { "cat": "Technologies", "q": "Comment un système d'exploitation facilite-t-il l'utilisation d'un ordinateur ?", "r": "En gérant le matériel et les" },
-  { "cat": "Technologies", "q": "Quelle invention récente permet de conserver les vaccins en zones rurales africaines ?", "r": "Le réfrigérateur" },
-  { "cat": "Technologies", "q": "Quel principe physique découvert par Archimède explique la flottabilité ?", "r": "La poussée d'Archimède (IIIe siècle" },
-  { "cat": "Technologies", "q": "Dans quel but les serveurs informatiques sont-ils utilisés ?", "r": "Pour stocker et gérer les" },
-  { "cat": "Technologies", "q": "Quel inventeur africain recycle les déchets électroniques en imprimantes 3D ?", "r": "Afate Gnikou" },
-  { "cat": "Technologies", "q": "À quoi sert la cybersécurité dans le monde numérique actuel ?", "r": "À protéger les données et systèmes" },
-  { "cat": "Technologies", "q": "Comment l'intelligence artificielle améliore-t-elle la médecine moderne ?", "r": "En facilitant le" },
-  { "cat": "Technologies", "q": "Quelle innovation permet l'enseignement à distance aujourd'hui ?", "r": "Les plateformes" },
-  { "cat": "Technologies", "q": "Qui utilise les drones médicaux en Afrique et dans quel objectif ?", "r": "Le Rwanda pour livrer du" },
-  { "cat": "Technologies", "q": "Quelle initiative technologique est utilisée dans l'agriculture béninoise ?", "r": "L'irrigation" },
-  { "cat": "Technologies", "q": "Quand l'énergie solaire a-t-elle commencé à se développer au Bénin ?", "r": "À partir des années" },
-  { "cat": "Technologies", "q": "Comment les feux tricolores intelligents améliorent-ils la circulation ?", "r": "En s'adaptant au flux des" },
-  { "cat": "Technologies", "q": "Quel outil permet de mesurer une grandeur physique ?", "r": "Le" },
-  { "cat": "Technologies", "q": "Quelle invention africaine a révolutionné les services financiers mobiles ?", "r": "M-Pesa (Kenya," },
-  { "cat": "Technologies", "q": "Dans quel domaine la robotique est-elle la plus utilisée ?", "r": "" },
-  { "cat": "Technologies", "q": "Comment le cloud computing facilite-t-il l'accès aux données ?", "r": "Par le stockage en" },
-  { "cat": "Technologies", "q": "Quelle innovation africaine améliore l'accès à l'eau potable ?", "r": "Les filtres à eau" },
-  { "cat": "Technologies", "q": "Quel domaine scientifique étudie la production de l'électricité ?", "r": "" },
-  { "cat": "Technologies", "q": "Quand le moteur à combustion interne a-t-il été inventé ?", "r": "Vers 1876 (Nikolaus" },
-  { "cat": "Technologies", "q": "Qui accompagne les startups technologiques en Afrique ?", "r": "Les hubs" },
-  { "cat": "Technologies", "q": "Comment les ondes électromagnétiques sont-elles utilisées ?", "r": "Pour la communication sans" },
-  { "cat": "Technologies", "q": "Quelle initiative béninoise développe l'électricité en milieu rural ?", "r": "Les mini-centrales" },
-  { "cat": "Technologies", "q": "Que signifie l'expression \"Internet des objets\" ?", "r": "La connexion des objets entre" },
-  { "cat": "Technologies", "q": "Quel inventeur africain est connu pour l'innovation frugale ?", "r": "William Kamkwamba" },
-  { "cat": "Technologies", "q": "Comment l'agriculture de précision améliore-t-elle les rendements ?", "r": "En optimisant les" },
-  { "cat": "Technologies", "q": "Quelle solution technologique réduit la pollution urbaine ?", "r": "Les transports" },
-  { "cat": "Technologies", "q": "Quel concept désigne une innovation simple et accessible ?", "r": "L'innovation" },
-  { "cat": "Technologies", "q": "Quel est l'avantage principal des inventions africaines locales ?", "r": "Leur adaptation au" },
-  { "cat": "Technologies", "q": "Comment les énergies renouvelables renforcent-elles l'autonomie africaine ?", "r": "En réduisant la dépendance" },
-  { "cat": "Technologies", "q": "Que désigne la notion de fracture numérique ?", "r": "L'inégalité d'accès aux" },
-  { "cat": "Technologies", "q": "Quel danger environnemental posent les déchets électroniques ?", "r": "La pollution" },
-  { "cat": "Technologies", "q": "Quel instrument permet d'observer l'invisible à l'œil nu ?", "r": "Le" },
-  { "cat": "Technologies", "q": "Dans quel domaine intervient le génie mécanique ?", "r": "La conception des" },
-  { "cat": "Technologies", "q": "Comment l'automatisation transforme-t-elle le monde du travail ?", "r": "En modifiant les" },
-  { "cat": "Technologies", "q": "Quel rôle joue l'éthique dans le développement technologique ?", "r": "Encadrer l'usage des" },
-  { "cat": "Technologies", "q": "Quelle technologie favorise l'éducation en zones rurales africaines ?", "r": "Les tablettes" },
-  { "cat": "Technologies", "q": "Quand la batterie rechargeable a-t-elle été inventée ?", "r": "En 1859 par Gaston" },
-  { "cat": "Technologies", "q": "Comment les bases de données améliorent-elles la santé publique ?", "r": "En facilitant le suivi" },
-  { "cat": "Technologies", "q": "Quelle qualité est essentielle chez un inventeur ?", "r": "La" },
-  //sport
-  { "cat": "Sport", "q": "Quel pays africain a remporté la CAN 2021 en football ?", "r": "Sénégal" },
-  { "cat": "Sport", "q": "Quel pays africain a organisé la Coupe du Monde de football 2010 ?", "r": "Afrique du Sud" },
-  { "cat": "Sport", "q": "Quel pays africain domine traditionnellement le basket-ball masculin en Afrique ?", "r": "Tunisie" },
-  { "cat": "Sport", "q": "Quel pays africain est une grande nation de la pétanque mondiale ?", "r": "Madagascar" },
-  { "cat": "Sport", "q": "Quel joueur africain détient le record de Ballons d'Or africains ?", "r": "Samuel Eto'o" },
-  { "cat": "Sport", "q": "Quel pays africain a atteint les demi-finales de la Coupe du Monde 2022 ?", "r": "Maroc" },
-  { "cat": "Sport", "q": "Quel pays africain a remporté la CAN 2019 ?", "r": "Algérie" },
-  { "cat": "Sport", "q": "Quel pays africain est régulièrement présent dans les compétitions internationales de tennis ?", "r": "Afrique du Sud" },
-  { "cat": "Sport", "q": "Quel pays africain est champion du monde de pétanque en 1999 et 2016 ?", "r": "Madagascar" },
-  { "cat": "Sport", "q": "Quel pays africain domine le volleyball masculin en Afrique ces dernières années ?", "r": "Tunisie" },
-  { "cat": "Sport", "q": "Quel pays africain est le plus titré à l'Afrobasket masculin ?", "r": "Égypte" },
-  { "cat": "Sport", "q": "Quel pays africain est une référence africaine en tennis de table ?", "r": "Égypte" },
-  { "cat": "Sport", "q": "Quel pays africain a remporté le plus de Coupes d'Afrique des Nations (football) ?", "r": "Égypte" },
-  { "cat": "Sport", "q": "Quel pays africain est reconnu pour ses performances en athlétisme de fond ?", "r": "Kenya" },
-  { "cat": "Sport", "q": "Quel sport de précision a offert plusieurs titres mondiaux à l'Afrique ?", "r": "La pétanque" },
-  { "cat": "Sport", "q": "Comment s'appelle l'équipe nationale de football du Bénin ?", "r": "Les Guépards du Bénin" },
-  { "cat": "Sport", "q": "Comment s'appelle le championnat national de football du Bénin ?", "r": "La Super Ligue Pro" },
-  { "cat": "Sport", "q": "Quel club est actuellement triple champion du championnat béninois de football ?", "r": "Coton FC" },
-  { "cat": "Sport", "q": "Quel sport a fait du Bénin un champion du monde ?", "r": "Le Scrabble" },
-  { "cat": "Sport", "q": "Quelle discipline sportive a offert au Bénin sa première médaille aux Jeux Africains ?", "r": "L'athlétisme" },
-  { "cat": "Sport", "q": "En quelle année le Bénin a-t-il participé pour la première fois à une CAN ?", "r": "2004" },
-  { "cat": "Sport", "q": "Quel stade est le principal stade du Bénin ?", "r": "Stade de l'Amitié Général Mathieu Kérékou" },
-  { "cat": "Sport", "q": "Quelle ville abrite le stade Charles de Gaulle ?", "r": "Porto-Novo" },
-  { "cat": "Sport", "q": "Quel club béninois est surnommé les \"Oranges et Noirs\" ?", "r": "Dragons FC" },
-  { "cat": "Sport", "q": "Quel sport collectif est le plus pratiqué au Bénin ?", "r": "Le football" },
-  { "cat": "Sport", "q": "Quel club béninois est basé à Parakou ?", "r": "Buffles FC" },
-  { "cat": "Sport", "q": "Quel club béninois de football féminin est basé à Lokossa ?", "r": "Vigueur FC" },
-  { "cat": "Sport", "q": "Quel pays a éliminé le Bénin en quart de finale de la CAN 2019 ?", "r": "Sénégal" },
-  { "cat": "Sport", "q": "Au cours de quelle saison Loto Popo a gagné le championnat Béninois ?", "r": "Saison 2020-2021" },
-  { "cat": "Sport", "q": "Lors des championnats universitaire 2025 à quelle phase l'équipe de l'Insti Lokossa a été tenu en échec ?", "r": "Demi-Finale" },
-  { "cat": "Sport", "q": "Quelle est l'équipe la plus titrée du championnat Béninois ?", "r": "As Dragons de l'Ouémé" },
-  { "cat": "Sport", "q": "Qui a marqué le premier but béninois à la dernière CAN à laquelle le Bénin a participé ?", "r": "Yoan Roche (Contre le Botswana)" },
-  { "cat": "Sport", "q": "Quelle est l'équipe championne en titre du championnat Masculin de football Bénin ?", "r": "Dadjè FC" },
-  { "cat": "Sport", "q": "Quelle est l'équipe championne en titre du championnat de basketball béninois ?", "r": "Élan Coton BBC" },
-  { "cat": "Sport", "q": "Quelle est l'équipe championne en titre du championnat Féminin de football Bénin ?", "r": "Sam Nelly FC" },
-  { "cat": "Sport", "q": "Quel est le joueur Béninois ayant participé à la CAN2025 qui évolue à ASEC Mimosas ?", "r": "Romaric Amoussoun" },
-  { "cat": "Sport", "q": "Au cours de quelle saison Vigueur FC de Lokossa a rejoint la D1 Féminine ?", "r": "Saison 2021-2022" },
-  { "cat": "Sport", "q": "Quel pays a remporté la Coupe du Monde de football 2018 ?", "r": "France" },
-  { "cat": "Sport", "q": "Quelle équipe est championne du monde de football masculin actuellement ?", "r": "Argentine" },
-  { "cat": "Sport", "q": "Quel tournoi de tennis se joue sur terre battue ?", "r": "Roland-Garros" },
-  { "cat": "Sport", "q": "Qui est le meilleur buteur de l'histoire de la Coupe du Monde ?", "r": "Miroslav Klose" },
-  { "cat": "Sport", "q": "Quelle est la ligue de basket la plus prestigieuse au monde ?", "r": "La NBA" },
-  { "cat": "Sport", "q": "Quel club est surnommé \"Les Red Devils\" ?", "r": "Manchester United" },
-  { "cat": "Sport", "q": "Quel sport utilise un palet ?", "r": "Le hockey sur glace" },
-  { "cat": "Sport", "q": "Combien de points rapporte une victoire en Formule 1 ?", "r": "25 points" },
-  { "cat": "Sport", "q": "Quelle écurie est la plus titrée en Formule 1 ?", "r": "Ferrari" },
-  { "cat": "Sport", "q": "Quel club joue au stade Camp Nou ?", "r": "FC Barcelone" },
-  { "cat": "Sport", "q": "Quel nageur détient le record du plus grand nombre de médailles olympiques ?", "r": "Michael Phelps" },
-  { "cat": "Sport", "q": "Quel sport utilise les termes \"ace\" et \"break\" ?", "r": "Le tennis" },
-  { "cat": "Sport", "q": "Quel est le plus grand derby d'Espagne ?", "r": "El Clásico (Real Madrid – FC Barcelone)" }
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quelle a été la croissance économique du Bénin en 2024, son niveau le plus haut depuis 1990 ?",
+    "r": "7,5%"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel secteur a principalement contribué à la hausse des exportations du Bénin au premier trimestre 2025, représentant 36 points de pourcentage ?",
+    "r": "Coton brut"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Âgé d'une quarantaine d'années, qui a commandé le 3e Groupement inter-armes de la Garde nationale jusqu'en janvier 2025 avant le putsch ?",
+    "r": "Colonel Pascal Tigri"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel pilote et Directeur du cabinet militaire du Président a reçu la plus haute distinction militaire béninoise en 2025 ?",
+    "r": "Général Bertin BADA"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Parmi les leaders noirs influents en économie mondiale, Qui est la première dirigeante noire de l'histoire de l'OMC ayant pris fonction en 2021 et reconduit en 2025 ?",
+    "r": "Ngozi Okonjo-Iweala"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Diplômée de l'Université de Tours et de l'École Supérieure d'Assurance de Paris, qui dirige le ministère de l'Industrie et du Commerce au Bénin depuis 2019, après avoir été DG du Groupe OLEA Bénin et experte en assurance internationale ?",
+    "r": "Shadiya Alimatou Assouman"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quelle ville du Bénin est surnommée la cité des kpetoni ?",
+    "r": "Ville de Djougou"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Je suis une comédienne et créatrice de contenu ivoirienne. J'ai lutté publiquement contre le cancer en 2024-2025. Épouse d'un chanteur célèbre, je m'éteins le 3 décembre 2025 à Abidjan. Qui suis-je ?",
+    "r": "Nadiya Sabeh"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Comment se nomme l'opération militaire lancée par les Forces Armées Béninoises (FAB) pour lutter contre les incursions terroristes dans les départements de l'Alibori et de l'Atacora ?",
+    "r": "L'Opération Mirador"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel complexe industriel situé près de Cotonou, devenu le fer de lance de la transformation locale (coton, soja, noix de cajou), a inauguré de nouvelles usines textiles en 2025 ?",
+    "r": "La GDIZ (Zone Industrielle de Glo-Djigbé)"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "En quelle année précise a été votée la révision constitutionnelle ayant instauré le poste de \"Vice-Président\" au Bénin, poste qui sera à nouveau pourvu en 2026 ?",
+    "r": "2019 (Loi du 7 novembre 2019)"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Qui est l'actuel Médiateur de la République au Bénin ?",
+    "r": "M. Pascal Essou"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Qui a été le premier secrétaire exécutif de la capitale économique du Bénin lors de la mise en œuvre de la réforme des collectivités locales et la décentralisation ?",
+    "r": "Monsieur Nestor Bossou Manonwomeh"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel virus a fait l'objet d'une urgence de santé mondiale déclarée par l'OMS en 2025 ?",
+    "r": "MPOX / Variole du singe"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel est le nom du pape élu en mai 2025 lors d'un conclave historique, premier souverain pontife d'origine américaine depuis des siècles ?",
+    "r": "Pape Léon XVI"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel est le nom de la monnaie unique que la CEDEAO projette de lancer ?",
+    "r": "Eco"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Je suis la première femme présidente de Tanzanie, réélue avec 98% des voix en 2025. J'ai justifié les exécutions par les forces de sécurité contre des opposants lors des troubles post-électoraux à Dar es Salaam. Qui suis-je ?",
+    "r": "Samia Suluhu Hassan"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Première femme à diriger le Ministère de l'Économie et des Finances en 2011, elle dirige le ministère du travail et de la fonction publique depuis avril 2016. Elle s'appelle ?",
+    "r": "Madame Adidjatou Mathis"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "En quel mois 2025 des militaires ont-ils annoncé avoir pris le 'contrôle total' de la Guinée-Bissau, suspendu le processus électoral ?",
+    "r": "Novembre"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quelle somme en espèces (1,5 milliard FCFA en sacs de billets) a été remise au colonel Tévoédjèr par Oswald Homeky et Olivier Boko lors du présumé complot contre Patrice Talon, saisi les 6 août et 24 septembre 2024 ?",
+    "r": "1,5 milliard FCFA"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Dès son investiture le 20 janvier 2025, quelle organisation onusienne Donald Trump a-t-il officiellement quittée par décret, suspendant au passage tous les financements américains ?",
+    "r": "OMS (Organisation mondiale de la santé)"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "En novembre 2021, combien de \"trésors royaux d'Abomey\" la France a-t-elle officiellement restitués au Bénin ?",
+    "r": "26 trésors"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel organe technique est chargé de la gestion du registre national des personnes physiques ?",
+    "r": "L'ANIP (Agence Nationale d'Identification des Personnes)"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "En août 2025, un sommet historique s'est tenu à Anchorage (Alaska) pour discuter de l'avenir du conflit ukrainien. Quels sont les deux seuls chefs d'État qui se sont rencontrés lors de ce tête-à-tête, sans les autres acteurs du conflit ?",
+    "r": "Donald Trump (USA) et Vladimir Poutine (Russie)"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quels sont les pays dont les noms forment l'acronyme BRICS (dans l'ordre) ?",
+    "r": "Brazil, Russia, India, China, South Africa"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel a été le résultat de la tentative de coup d'État au Bénin en décembre 2025, annoncée puis déjouée selon le ministre de l'Intérieur ?",
+    "r": "Déjouée par les forces loyalistes"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel pays africain a accueilli le premier sommet du G20 sur le sol africain en 2025 ?",
+    "r": "Afrique du Sud"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "De combien de lits est doté le centre hospitalier universitaire de Calavi ?",
+    "r": "416 lits"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quelle est la capitale administrative du Bénin, bien que Cotonou soit la capitale économique ?",
+    "r": "Porto-Novo"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Qui est l'actuel président du Bénin, réélu en 2021 et dont le mandat s'étend jusqu'en 2026, au cœur des débats sur la stabilité politique en 2025 ?",
+    "r": "Patrice Talon"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Qui est l'ancien Marine, diplômé de Yale, auteur de Hillbilly Elegy, élu sénateur de l'Ohio en 2022 et devenu vice-président des États-Unis en 2025 ?",
+    "r": "Vice-président JD Vance (James David Vance)"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Je suis le pays leader mondial pour le paiement mobile grâce au système M-Pesa, ma capitale est Nairobi, et mon président actuel est William Ruto. Qui suis-je ?",
+    "r": "Le Kenya"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Associez les personnalités à leurs rôles : 1. Elon Musk 2. Antonio Guterres 3. Rodri",
+    "r": "1-B, 2-A, 3-C"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Associez les institutions béninoises à leurs présidents actuels : 1. Cour Constitutionnelle 2. Assemblée Nationale 3. Cour Suprême",
+    "r": "1-B, 2-A, 3-C"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Associez les sommets aux villes hôtes : 1. Belém 2. Bakou 3. Afrique du Sud",
+    "r": "COP29 - Bakou, COP30 - Belém, G20 - Afrique du Sud"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Ancien doyen de la faculté de droit et avocat, nommé à la tête de la plus haute juridiction du Bénin en 2023. En 2025, mon institution est au cœur des débats sur le Code électoral. Qui suis-je ?",
+    "r": "Cossi Dorothé Sossa (Président de la Cour Constitutionnelle)"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Sorti de prison seulement quelques jours avant l'élection présidentielle de mars 2024, j'ai été élu dès le premier tour, devenant à 44 ans le plus jeune président de l'histoire de mon pays. Je prône une rupture souverainiste. Qui suis-je ?",
+    "r": "Bassirou Diomaye Faye"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Après une campagne historique marquée par des procès et deux tentatives d'assassinat, j'ai remporté l'élection présidentielle de novembre 2024. J'ai officiellement retrouvé le Bureau Ovale lors de mon investiture le 20 janvier 2025. Qui suis-je ?",
+    "r": "Donald Trump"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Homme noir le plus riche du monde, j'ai enfin lancé en 2024-2025 la production de carburant dans ma méga-raffinerie près de Lagos. Qui suis-je ?",
+    "r": "Aliko Dangote"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Ancien négociateur du Brexit et figure de la droite, j'ai été nommé Premier ministre par Emmanuel Macron en septembre 2024. Qui suis-je ?",
+    "r": "Michel Barnier"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Ministre des Affaires étrangères du Bénin, je suis en première ligne en 2024 et 2025 pour gérer les crises diplomatiques régionales, notamment le dossier complexe de l'exportation du pétrole nigérien via le port de Sèmè-Kpodji. Qui suis-je ?",
+    "r": "Olushegun Adjadi Bakari"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Militaire de carrière, je suis le président de la transition au Mali. En 2024, avec mes homologues du Burkina Faso et du Niger, j'ai scellé le retrait de nos pays de la CEDEAO pour diriger la Confédération de l'Alliance des États du Sahel (AES). Qui suis-je ?",
+    "r": "Assimi Goita"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Légende de la musique béninoise et mondiale, j'ai célébré mes 40 ans de carrière. Détentrice de 5 Grammy Awards, je continue de porter la voix de l'Afrique dans les plus grandes instances internationales. Qui suis-je ?",
+    "r": "Angélique Kidjo"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Soutien massif de Donald Trump en 2024, j'ai été nommé début 2025 à la tête d'un nouveau \"Département de l'efficacité gouvernementale\" aux États-Unis, tout en dirigeant Tesla, X (Twitter) et SpaceX. Qui suis-je ?",
+    "r": "Elon Musk"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Je suis un pays dont Dakha est la capitale, mais je ne suis pas situé en Afrique. Qui suis-je ?",
+    "r": "Bangladesh"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Je suis la première femme à devenir présidente de la Namibie, investie en 2025 après une élection historique marquant un tournant pour l'égalité des genres en Afrique australe. Qui suis-je ?",
+    "r": "Netumbo Nandi-Ndaitwah"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Je suis la première femme à occuper le poste de Première ministre au Japon, investie en 2025, marquant un jalon pour les femmes dans la politique asiatique. Qui suis-je ?",
+    "r": "Sanae Takaichi"
+  },
+ {
+    "cat": "Logique & Mathématiques",
+    "q": "Un bus part de Cotonou vers Lokossa avec 50 passagers. À Comé, 10 personnes descendent et 5 montent. Combien de personnes arrivent à Lokossa ?",
+    "r": "45 personnes"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si un étudiant de l'INSTI met 8 minutes pour marcher du portail au bloc de Génie Civil, combien de temps mettra-t-il pour faire l'aller-retour 3 fois ?",
+    "r": "48 minutes"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Le département du Mono a le code \"1\". Si on multiplie ce code par le nombre de couleurs du drapeau béninois, quel chiffre obtient-on ?",
+    "r": "3"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "À Lokossa, un vendeur de jus propose 3 verres pour 500 FCFA. Combien coûtent 12 verres ?",
+    "r": "2000 FCFA"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si l'INSTI a été intégré à l'Université d'Abomey en 2017, combien d'années d'existence sous ce rattachement fêtera-t-il en 2025 ?",
+    "r": "8 ans"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un étudiant de Génie Électrique a besoin de 4 piles de 1,5V pour son projet. S'il les branche en série, quelle est la tension totale obtenue ?",
+    "r": "6V"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Le mot \"LOKOSSA\" contient combien de voyelles ?",
+    "r": "3"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si 4 équipes de l'INSTI s'affrontent, et que chaque équipe doit jouer une fois contre toutes les autres, combien de matchs y aura-t-il au total ?",
+    "r": "6 matchs"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un polygone a autant de côtés que le Bénin a de départements divisés par 4. Quel est ce polygone ?",
+    "r": "Un triangle"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si vous quittez Lokossa à 07h45 pour un trajet de 1h30, à quelle heure arrivez-vous à destination ?",
+    "r": "09h15"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Une équipe de \"Génie en herbe\" est composée de 3 garçons et 1 fille. Quel est le pourcentage de filles dans l'équipe ?",
+    "r": "25%"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Dans le mot \"BENIN\", quelle est la position de la lettre 'I' dans l'alphabet ?",
+    "r": "9ème"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si le prix d'un ticket de restaurant universitaire passe de 400 FCFA à 500 FCFA, quelle est l'augmentation en pourcentage ?",
+    "r": "25%"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un technicien de maintenance doit visser 12 vis par machine. S'il a 5 machines, combien de vis doit-il manipuler ?",
+    "r": "60 vis"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si on double la population d'une classe de 25 étudiants de Génie Civil et qu'on en retire 10, combien en reste-t-il ?",
+    "r": "40 étudiants"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Combien de jours y a-t-il au total dans les mois de Juillet et Août (période de vacances à Lokossa) ?",
+    "r": "62 jours"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si un groupe de 5 étudiants partage équitablement une prime de 25 500 FCFA, combien reçoit chaque étudiant ?",
+    "r": "5 100 FCFA"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si vous lisez les 20 premières pages d'un manuel technique de 100 pages, quel pourcentage du livre vous reste-t-il à lire ?",
+    "r": "80%"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un mur de 10 mètres nécessite 2 couches de peinture. Si un pot couvre 5 mètres par couche, combien de pots faut-il ?",
+    "r": "4 pots"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "À Lokossa, si 3 mangues coûtent 100 FCFA, combien de mangues peut-on avoir avec 1000 FCFA ?",
+    "r": "30 mangues"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si l'Union Africaine compte 55 pays et que 20 sont en Afrique de l'Ouest, combien n'y sont pas ?",
+    "r": "35 pays"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un avion traverse 3 fuseaux horaires vers l'Est. S'il est 12h au départ, quelle heure est-il à l'arrivée (sans compter le temps de vol) ?",
+    "r": "15h"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si un investisseur africain place 1 million de FCFA à un taux d'intérêt simple de 10% par an, combien aura-t-il après 2 ans ?",
+    "r": "1 200 000 FCFA"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Quelle est la moitié de la moitié de 1000 kilomètres (distance approximative entre certaines capitales) ?",
+    "r": "250 km"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si le Nigeria produit 2 millions de barils de pétrole par jour, combien en produit-il en une semaine ?",
+    "r": "14 millions"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un commerçant achète un pagne à 5000 FCFA et le revend 7500 FCFA. Quel est son bénéfice ?",
+    "r": "2500 FCFA"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si 5 ouvriers construisent un puits en 10 jours, combien de temps mettront 10 ouvriers pour le même travail ?",
+    "r": "5 jours"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Quel chiffre obtient-on en multipliant le nombre de roues d'un tricycle par le nombre de pattes d'un dromadaire ?",
+    "r": "12"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si un athlète court 100m en 10 secondes, quelle est sa vitesse en mètres par minute ?",
+    "r": "600 m/min"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Complétez la suite : 2, 4, 8, 16, ... ?",
+    "r": "32"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si vous avez 3 billets de 5000 FCFA, 2 billets de 2000 FCFA et 1 billet de 1000 FCFA, quelle somme totale avez-vous ?",
+    "r": "20 000 FCFA"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Le mont Kilimandjaro mesure 5 895 mètres. Arrondissez ce chiffre à la centaine la plus proche.",
+    "r": "5 900 mètres"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un pays africain a une croissance de 5% par an. Si son PIB est de 100 milliards, quel sera-t-il l'année suivante ?",
+    "r": "105 milliards"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si une année est bissextile, combien d'heures compte le mois de février ?",
+    "r": "696 heures"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Quel est le prochain nombre premier après 11 ?",
+    "r": "13"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Quel est le résultat de (10*10) + (5*5) ?",
+    "r": "125"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si un gâteau est coupé en 8 parts et que vous en mangez 1/4, combien de parts reste-t-il ?",
+    "r": "6 parts"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Dans une famille, chaque fille a autant de frères que de sœurs, et chaque fils a deux fois plus de sœurs que de frères. Combien y a-t-il d'enfants ?",
+    "r": "7 enfants (4 filles, 3 garçons)"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Quelle est la racine carrée de 81 ?",
+    "r": "9"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si un stylo et une gomme coûtent 1,10 € et que le stylo coûte 1 € de plus que la gomme, quel est le prix de la gomme ?",
+    "r": "0,05 € (ou 5 centimes)"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un nénuphar double de taille chaque jour dans un lac. S'il met 48 jours pour couvrir tout le lac, combien de jours lui faut-il pour en couvrir la moitié ?",
+    "r": "47 jours"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si 3x = 21, quelle est la valeur de x ?",
+    "r": "7"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Combien de faces possède un cube ?",
+    "r": "6 faces"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si vous lancez deux dés à 6 faces, quelle est la somme minimale que vous pouvez obtenir ?",
+    "r": "2"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un père a 45 ans et son fils 15 ans. Dans combien d'années le père aura-t-il le double de l'âge du fils ?",
+    "r": "15 ans (Le père aura 60 et le fils 30)"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Quelle est la somme des chiffres de 2025 ?",
+    "r": "9"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si un train avance à 120 km/h, combien de kilomètres parcourt-il en 20 minutes ?",
+    "r": "40 km"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Quel est le complément à 100 de 37 ?",
+    "r": "63"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si un triangle a deux côtés égaux, comment l'appelle-t-on ?",
+    "r": "Un triangle isocèle"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Combien font 1*2*3*0*4*5 ?",
+    "r": "0"
+  }, 
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quelle a été la croissance économique du Bénin en 2024, son niveau le plus haut depuis 1990 ?",
+    "r": "7,5%"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel secteur a principalement contribué à la hausse des exportations du Bénin au premier trimestre 2025, représentant 36 points de pourcentage ?",
+    "r": "Coton brut"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Âgé d'une quarantaine d'années, qui a commandé le 3e Groupement inter-armes de la Garde nationale jusqu'en janvier 2025 avant le putsch ?",
+    "r": "Colonel Pascal Tigri"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel pilote et Directeur du cabinet militaire du Président a reçu la plus haute distinction militaire béninoise en 2025 ?",
+    "r": "Général Bertin BADA"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Parmi les leaders noirs influents en économie mondiale, Qui est la première dirigeante noire de l'histoire de l'OMC ayant pris fonction en 2021 et reconduit en 2025 ?",
+    "r": "Ngozi Okonjo-Iweala"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Diplômée de l'Université de Tours et de l'École Supérieure d'Assurance de Paris, qui dirige le ministère de l'Industrie et du Commerce au Bénin depuis 2019, après avoir été DG du Groupe OLEA Bénin et experte en assurance internationale ?",
+    "r": "Shadiya Alimatou Assouman"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quelle ville du Bénin est surnommée la cité des kpetoni ?",
+    "r": "Ville de Djougou"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Je suis une comédienne et créatrice de contenu ivoirienne. J'ai lutté publiquement contre le cancer en 2024-2025. Épouse d'un chanteur célèbre, je m'éteins le 3 décembre 2025 à Abidjan. Qui suis-je ?",
+    "r": "Nadiya Sabeh"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Comment se nomme l'opération militaire lancée par les Forces Armées Béninoises (FAB) pour lutter contre les incursions terroristes dans les départements de l'Alibori et de l'Atacora ?",
+    "r": "L'Opération Mirador"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel complexe industriel situé près de Cotonou, devenu le fer de lance de la transformation locale (coton, soja, noix de cajou), a inauguré de nouvelles usines textiles en 2025 ?",
+    "r": "La GDIZ (Zone Industrielle de Glo-Djigbé)"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "En quelle année précise a été votée la révision constitutionnelle ayant instauré le poste de \"Vice-Président\" au Bénin, poste qui sera à nouveau pourvu en 2026 ?",
+    "r": "2019 (Loi du 7 novembre 2019)"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Qui est l'actuel Médiateur de la République au Bénin ?",
+    "r": "M. Pascal Essou"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Qui a été le premier secrétaire exécutif de la capitale économique du Bénin lors de la mise en œuvre de la réforme des collectivités locales et la décentralisation ?",
+    "r": "Monsieur Nestor Bossou Manonwomeh"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel virus a fait l'objet d'une urgence de santé mondiale déclarée par l'OMS en 2025 ?",
+    "r": "MPOX / Variole du singe"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel est le nom du pape élu en mai 2025 lors d'un conclave historique, premier souverain pontife d'origine américaine depuis des siècles ?",
+    "r": "Pape Léon XVI"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel est le nom de la monnaie unique que la CEDEAO projette de lancer ?",
+    "r": "Eco"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Je suis la première femme présidente de Tanzanie, réélue avec 98% des voix en 2025. J'ai justifié les exécutions par les forces de sécurité contre des opposants lors des troubles post-électoraux à Dar es Salaam. Qui suis-je ?",
+    "r": "Samia Suluhu Hassan"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Première femme à diriger le Ministère de l'Économie et des Finances en 2011, elle dirige le ministère du travail et de la fonction publique depuis avril 2016. Elle s'appelle ?",
+    "r": "Madame Adidjatou Mathis"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "En quel mois 2025 des militaires ont-ils annoncé avoir pris le 'contrôle total' de la Guinée-Bissau, suspendu le processus électoral ?",
+    "r": "Novembre"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quelle somme en espèces (1,5 milliard FCFA en sacs de billets) a été remise au colonel Tévoédjèr par Oswald Homeky et Olivier Boko lors du présumé complot contre Patrice Talon, saisi les 6 août et 24 septembre 2024 ?",
+    "r": "1,5 milliard FCFA"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Dès son investiture le 20 janvier 2025, quelle organisation onusienne Donald Trump a-t-il officiellement quittée par décret, suspendant au passage tous les financements américains ?",
+    "r": "OMS (Organisation mondiale de la santé)"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "En novembre 2021, combien de \"trésors royaux d'Abomey\" la France a-t-elle officiellement restitués au Bénin ?",
+    "r": "26 trésors"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel organe technique est chargé de la gestion du registre national des personnes physiques ?",
+    "r": "L'ANIP (Agence Nationale d'Identification des Personnes)"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "En août 2025, un sommet historique s'est tenu à Anchorage (Alaska) pour discuter de l'avenir du conflit ukrainien. Quels sont les deux seuls chefs d'État qui se sont rencontrés lors de ce tête-à-tête, sans les autres acteurs du conflit ?",
+    "r": "Donald Trump (USA) et Vladimir Poutine (Russie)"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quels sont les pays dont les noms forment l'acronyme BRICS (dans l'ordre) ?",
+    "r": "Brazil, Russia, India, China, South Africa"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel a été le résultat de la tentative de coup d'État au Bénin en décembre 2025, annoncée puis déjouée selon le ministre de l'Intérieur ?",
+    "r": "Déjouée par les forces loyalistes"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quel pays africain a accueilli le premier sommet du G20 sur le sol africain en 2025 ?",
+    "r": "Afrique du Sud"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "De combien de lits est doté le centre hospitalier universitaire de Calavi ?",
+    "r": "416 lits"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Quelle est la capitale administrative du Bénin, bien que Cotonou soit la capitale économique ?",
+    "r": "Porto-Novo"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Qui est l'actuel président du Bénin, réélu en 2021 et dont le mandat s'étend jusqu'en 2026, au cœur des débats sur la stabilité politique en 2025 ?",
+    "r": "Patrice Talon"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Qui est l'ancien Marine, diplômé de Yale, auteur de Hillbilly Elegy, élu sénateur de l'Ohio en 2022 et devenu vice-président des États-Unis en 2025 ?",
+    "r": "Vice-président JD Vance (James David Vance)"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Je suis le pays leader mondial pour le paiement mobile grâce au système M-Pesa, ma capitale est Nairobi, et mon président actuel est William Ruto. Qui suis-je ?",
+    "r": "Le Kenya"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Associez les personnalités à leurs rôles : 1. Elon Musk 2. Antonio Guterres 3. Rodri",
+    "r": "1-B, 2-A, 3-C"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Associez les institutions béninoises à leurs présidents actuels : 1. Cour Constitutionnelle 2. Assemblée Nationale 3. Cour Suprême",
+    "r": "1-B, 2-A, 3-C"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Associez les sommets aux villes hôtes : 1. Belém 2. Bakou 3. Afrique du Sud",
+    "r": "COP29 - Bakou, COP30 - Belém, G20 - Afrique du Sud"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Ancien doyen de la faculté de droit et avocat, nommé à la tête de la plus haute juridiction du Bénin en 2023. En 2025, mon institution est au cœur des débats sur le Code électoral. Qui suis-je ?",
+    "r": "Cossi Dorothé Sossa (Président de la Cour Constitutionnelle)"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Sorti de prison seulement quelques jours avant l'élection présidentielle de mars 2024, j'ai été élu dès le premier tour, devenant à 44 ans le plus jeune président de l'histoire de mon pays. Je prône une rupture souverainiste. Qui suis-je ?",
+    "r": "Bassirou Diomaye Faye"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Après une campagne historique marquée par des procès et deux tentatives d'assassinat, j'ai remporté l'élection présidentielle de novembre 2024. J'ai officiellement retrouvé le Bureau Ovale lors de mon investiture le 20 janvier 2025. Qui suis-je ?",
+    "r": "Donald Trump"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Homme noir le plus riche du monde, j'ai enfin lancé en 2024-2025 la production de carburant dans ma méga-raffinerie près de Lagos. Qui suis-je ?",
+    "r": "Aliko Dangote"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Ancien négociateur du Brexit et figure de la droite, j'ai été nommé Premier ministre par Emmanuel Macron en septembre 2024. Qui suis-je ?",
+    "r": "Michel Barnier"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Ministre des Affaires étrangères du Bénin, je suis en première ligne en 2024 et 2025 pour gérer les crises diplomatiques régionales, notamment le dossier complexe de l'exportation du pétrole nigérien via le port de Sèmè-Kpodji. Qui suis-je ?",
+    "r": "Olushegun Adjadi Bakari"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Militaire de carrière, je suis le président de la transition au Mali. En 2024, avec mes homologues du Burkina Faso et du Niger, j'ai scellé le retrait de nos pays de la CEDEAO pour diriger la Confédération de l'Alliance des États du Sahel (AES). Qui suis-je ?",
+    "r": "Assimi Goita"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Légende de la musique béninoise et mondiale, j'ai célébré mes 40 ans de carrière. Détentrice de 5 Grammy Awards, je continue de porter la voix de l'Afrique dans les plus grandes instances internationales. Qui suis-je ?",
+    "r": "Angélique Kidjo"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Soutien massif de Donald Trump en 2024, j'ai été nommé début 2025 à la tête d'un nouveau \"Département de l'efficacité gouvernementale\" aux États-Unis, tout en dirigeant Tesla, X (Twitter) et SpaceX. Qui suis-je ?",
+    "r": "Elon Musk"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Je suis un pays dont Dakha est la capitale, mais je ne suis pas situé en Afrique. Qui suis-je ?",
+    "r": "Bangladesh"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Je suis la première femme à devenir présidente de la Namibie, investie en 2025 après une élection historique marquant un tournant pour l'égalité des genres en Afrique australe. Qui suis-je ?",
+    "r": "Netumbo Nandi-Ndaitwah"
+  },
+  {
+    "cat": "Culture Générale et Actualité",
+    "q": "Je suis la première femme à occuper le poste de Première ministre au Japon, investie en 2025, marquant un jalon pour les femmes dans la politique asiatique. Qui suis-je ?",
+    "r": "Sanae Takaichi"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un bus part de Cotonou vers Lokossa avec 50 passagers. À Comé, 10 personnes descendent et 5 montent. Combien de personnes arrivent à Lokossa ?",
+    "r": "45 personnes"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si un étudiant de l'INSTI met 8 minutes pour marcher du portail au bloc de Génie Civil, combien de temps mettra-t-il pour faire l'aller-retour 3 fois ?",
+    "r": "48 minutes"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Le département du Mono a le code \"1\". Si on multiplie ce code par le nombre de couleurs du drapeau béninois, quel chiffre obtient-on ?",
+    "r": "3"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "À Lokossa, un vendeur de jus propose 3 verres pour 500 FCFA. Combien coûtent 12 verres ?",
+    "r": "2000 FCFA"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si l'INSTI a été intégré à l'Université d'Abomey en 2017, combien d'années d'existence sous ce rattachement fêtera-t-il en 2025 ?",
+    "r": "8 ans"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un étudiant de Génie Électrique a besoin de 4 piles de 1,5V pour son projet. S'il les branche en série, quelle est la tension totale obtenue ?",
+    "r": "6V"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Le mot \"LOKOSSA\" contient combien de voyelles ?",
+    "r": "3"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si 4 équipes de l'INSTI s'affrontent, et que chaque équipe doit jouer une fois contre toutes les autres, combien de matchs y aura-t-il au total ?",
+    "r": "6 matchs"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un polygone a autant de côtés que le Bénin a de départements divisés par 4. Quel est ce polygone ?",
+    "r": "Un triangle"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si vous quittez Lokossa à 07h45 pour un trajet de 1h30, à quelle heure arrivez-vous à destination ?",
+    "r": "09h15"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Une équipe de \"Génie en herbe\" est composée de 3 garçons et 1 fille. Quel est le pourcentage de filles dans l'équipe ?",
+    "r": "25%"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Dans le mot \"BENIN\", quelle est la position de la lettre 'I' dans l'alphabet ?",
+    "r": "9ème"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si le prix d'un ticket de restaurant universitaire passe de 400 FCFA à 500 FCFA, quelle est l'augmentation en pourcentage ?",
+    "r": "25%"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un technicien de maintenance doit visser 12 vis par machine. S'il a 5 machines, combien de vis doit-il manipuler ?",
+    "r": "60 vis"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si on double la population d'une classe de 25 étudiants de Génie Civil et qu'on en retire 10, combien en reste-t-il ?",
+    "r": "40 étudiants"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Combien de jours y a-t-il au total dans les mois de Juillet et Août (période de vacances à Lokossa) ?",
+    "r": "62 jours"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si un groupe de 5 étudiants partage équitablement une prime de 25 500 FCFA, combien reçoit chaque étudiant ?",
+    "r": "5 100 FCFA"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si vous lisez les 20 premières pages d'un manuel technique de 100 pages, quel pourcentage du livre vous reste-t-il à lire ?",
+    "r": "80%"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un mur de 10 mètres nécessite 2 couches de peinture. Si un pot couvre 5 mètres par couche, combien de pots faut-il ?",
+    "r": "4 pots"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "À Lokossa, si 3 mangues coûtent 100 FCFA, combien de mangues peut-on avoir avec 1000 FCFA ?",
+    "r": "30 mangues"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si l'Union Africaine compte 55 pays et que 20 sont en Afrique de l'Ouest, combien n'y sont pas ?",
+    "r": "35 pays"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un avion traverse 3 fuseaux horaires vers l'Est. S'il est 12h au départ, quelle heure est-il à l'arrivée (sans compter le temps de vol) ?",
+    "r": "15h"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si un investisseur africain place 1 million de FCFA à un taux d'intérêt simple de 10% par an, combien aura-t-il après 2 ans ?",
+    "r": "1 200 000 FCFA"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Quelle est la moitié de la moitié de 1000 kilomètres (distance approximative entre certaines capitales) ?",
+    "r": "250 km"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si le Nigeria produit 2 millions de barils de pétrole par jour, combien en produit-il en une semaine ?",
+    "r": "14 millions"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un commerçant achète un pagne à 5000 FCFA et le revend 7500 FCFA. Quel est son bénéfice ?",
+    "r": "2500 FCFA"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si 5 ouvriers construisent un puits en 10 jours, combien de temps mettront 10 ouvriers pour le même travail ?",
+    "r": "5 jours"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Quel chiffre obtient-on en multipliant le nombre de roues d'un tricycle par le nombre de pattes d'un dromadaire ?",
+    "r": "12"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si un athlète court 100m en 10 secondes, quelle est sa vitesse en mètres par minute ?",
+    "r": "600 m/min"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Complétez la suite : 2, 4, 8, 16, ... ?",
+    "r": "32"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si vous avez 3 billets de 5000 FCFA, 2 billets de 2000 FCFA et 1 billet de 1000 FCFA, quelle somme totale avez-vous ?",
+    "r": "20 000 FCFA"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Le mont Kilimandjaro mesure 5 895 mètres. Arrondissez ce chiffre à la centaine la plus proche.",
+    "r": "5 900 mètres"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un pays africain a une croissance de 5% par an. Si son PIB est de 100 milliards, quel sera-t-il l'année suivante ?",
+    "r": "105 milliards"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si une année est bissextile, combien d'heures compte le mois de février ?",
+    "r": "696 heures"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Quel est le prochain nombre premier après 11 ?",
+    "r": "13"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Quel est le résultat de (10*10) + (5*5) ?",
+    "r": "125"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si un gâteau est coupé en 8 parts et que vous en mangez 1/4, combien de parts reste-t-il ?",
+    "r": "6 parts"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Dans une famille, chaque fille a autant de frères que de sœurs, et chaque fils a deux fois plus de sœurs que de frères. Combien y a-t-il d'enfants ?",
+    "r": "7 enfants (4 filles, 3 garçons)"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Quelle est la racine carrée de 81 ?",
+    "r": "9"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si un stylo et une gomme coûtent 1,10 € et que le stylo coûte 1 € de plus que la gomme, quel est le prix de la gomme ?",
+    "r": "0,05 € (ou 5 centimes)"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un nénuphar double de taille chaque jour dans un lac. S'il met 48 jours pour couvrir tout le lac, combien de jours lui faut-il pour en couvrir la moitié ?",
+    "r": "47 jours"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si 3x = 21, quelle est la valeur de x ?",
+    "r": "7"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Combien de faces possède un cube ?",
+    "r": "6 faces"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si vous lancez deux dés à 6 faces, quelle est la somme minimale que vous pouvez obtenir ?",
+    "r": "2"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Un père a 45 ans et son fils 15 ans. Dans combien d'années le père aura-t-il le double de l'âge du fils ?",
+    "r": "15 ans (Le père aura 60 et le fils 30)"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Quelle est la somme des chiffres de 2025 ?",
+    "r": "9"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si un train avance à 120 km/h, combien de kilomètres parcourt-il en 20 minutes ?",
+    "r": "40 km"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Quel est le complément à 100 de 37 ?",
+    "r": "63"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Si un triangle a deux côtés égaux, comment l'appelle-t-on ?",
+    "r": "Un triangle isocèle"
+  },
+  {
+    "cat": "Logique & Mathématiques",
+    "q": "Combien font 1*2*3*0*4*5 ?",
+    "r": "0"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quelle est la valeur de l'imparfait dans : « Chaque matin, il prenait le bus pour l'INSTI » ?",
+    "r": "Imparfait d'habitude"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quelle figure de style est utilisée dans : « Le silence criait dans l'amphithéâtre » ?",
+    "r": "Personnification"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quel mode verbal est exigé après la locution « bien que » ?",
+    "r": "Le subjonctif"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quelle est la fonction grammaticale de « que » dans : « Le livre que j'ai lu » ?",
+    "r": "Pronom relatif COD"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quel est le type de proposition dans : « Quand il arrive, le cours commence » ?",
+    "r": "Proposition subordonnée circonstancielle de temps"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Qu'appelle-t-on des paronymes ?",
+    "r": "Des mots de forme proche mais de sens différent"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Dans « Il s'en souvient », quelle est la fonction de « en » ?",
+    "r": "Pronom complément"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Mettez à la voix passive : « Le professeur corrige les copies ».",
+    "r": "Les copies sont corrigées par le professeur"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Qu'est-ce qu'un pléonasme fautif ?",
+    "r": "Une répétition inutile du sens"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quelle est la valeur grammaticale de « arrivé » dans : « Arrivé à Lokossa, il appela sa famille » ?",
+    "r": "Participe passé employé avec une valeur circonstancielle de temps"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Comment appelle-t-on un mot qui possède plusieurs sens ?",
+    "r": "Un mot polysémique"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Avec quel mot le participe passé s'accorde-t-il lorsqu'il est conjugué avec « être » ?",
+    "r": "Avec le sujet"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Citez un connecteur logique d'opposition.",
+    "r": "Cependant"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quelle est la nature grammaticale de « puisque » ?",
+    "r": "Conjonction de subordination"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Qu'est-ce qu'une phrase injonctive ?",
+    "r": "Une phrase qui exprime un ordre ou un conseil"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quel écrivain béninois est considéré comme une figure majeure de la Négritude au Bénin ?",
+    "r": "Paulin Joachim"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quel écrivain béninois est l'auteur de Crépuscule des temps anciens ?",
+    "r": "Nazi Boni"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quel écrivain béninois est l'auteur du roman Un piège sans fin ?",
+    "r": "Olympe Bhëly-Quenum"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quel intellectuel béninois est connu pour ses travaux philosophiques sur la culture africaine ?",
+    "r": "Paulin Hountondji"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "À quel genre littéraire appartient une œuvre qui raconte la vie réelle de son auteur ?",
+    "r": "L'autobiographie"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quel est le genre littéraire dominant de « Une si longue lettre » de Mariama Bà ?",
+    "r": "Le roman épistolaire"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quel écrivain béninois est originaire du département du Mono ?",
+    "r": "Jean Pliya"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Dans quel genre Jean Pliya s'est-il principalement illustré ?",
+    "r": "Le théâtre"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quelle langue locale est majoritairement parlée à Lokossa ?",
+    "r": "Le mina"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "À quelle zone géographique du Bénin le mina est-il principalement rattaché ?",
+    "r": "Le Sud-Ouest du Bénin, notamment le Mono et le Couffo"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quelle est la langue officielle d'enseignement au Bénin ?",
+    "r": "Le français"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quel écrivain béninois a largement dénoncé les effets du colonialisme dans ses œuvres ?",
+    "r": "Olympe Bhély-Quenum"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quel est le rôle du narrateur omniscient dans un roman ?",
+    "r": "Il connaît les pensées, le passé et l'avenir des personnages"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Qu'appelle-t-on un registre de langue soutenu ?",
+    "r": "Un niveau de langue formel et soigné"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quel terme désigne le contraire de la synonymie ?",
+    "r": "L'antonymie"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quelle figure de style repose sur l'exagération ?",
+    "r": "L'hyperbole"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quelle œuvre théâtrale de Jean Pliya dénonce les abus de pouvoir ?",
+    "r": "Kondo le requin"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quel écrivain béninois a utilisé le théâtre comme outil d'éducation civique après les indépendances ?",
+    "r": "Jean Pliya"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Qu'est-ce qu'un essai littéraire ?",
+    "r": "Un texte argumentatif exprimant une réflexion personnelle"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quelle est la différence fondamentale entre auteur et narrateur ?",
+    "r": "L'auteur écrit l'œuvre, le narrateur raconte l'histoire"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Que signifie l'expression « tirer le diable par la queue » ?",
+    "r": "Vivre dans la pauvreté"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quelle expression française signifie « agir trop tard » ?",
+    "r": "Arriver après la bataille"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quel est l'équivalent français de « Knowledge is power » ?",
+    "r": "Le savoir est une puissance"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Qu'appelle-t-on une langue nationale au Bénin ?",
+    "r": "Une langue utilisée par une communauté du pays"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Dans quelle zone du Bénin le fon est-il principalement parlé ?",
+    "r": "Le Sud et le Centre du Bénin"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quelle est la différence entre une langue et un dialecte ?",
+    "r": "Le dialecte est une variante locale d'une langue"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quelle figure de style rapproche deux réalités sans outil de comparaison ?",
+    "r": "La métaphore"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Qu'est-ce qu'un champ lexical ?",
+    "r": "Un ensemble de mots liés à un même thème"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quelle langue nationale est majoritairement parlée dans le Sud du Bénin ?",
+    "r": "Le fon"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Qu'est-ce qu'un faux ami linguistique ?",
+    "r": "Un mot similaire dans deux langues mais de sens différent"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quelle forme est grammaticalement correcte : « malgré que » ou « bien que » ?",
+    "r": "Bien que"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quelle est la nature grammaticale de « lentement » ?",
+    "r": "Adverbe de manière"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "À quoi sert un complément circonstanciel dans une phrase ?",
+    "r": "À préciser les circonstances de l'action"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quel écrivain béninois originaire du Mono est connu pour ses essais et son engagement culturel ?",
+    "r": "Richard Dogbeh"
+  },
+  {
+    "cat": "Littérature et Langues",
+    "q": "Quelle est la fonction principale du langage selon la linguistique ?",
+    "r": "La communication"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Comment s'appelait le Bénin à l'époque coloniale française ?",
+    "r": "Le Dahomey"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "En quelle année les Français créent-ils officiellement la colonie du Dahomey et dépendances ?",
+    "r": "En 1894"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quel grand royaume précolonial a donné son nom à la colonie du Dahomey ?",
+    "r": "Le royaume du Danhomè (Dahomey)"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quel roi d'Abomey est connu pour sa résistance à la pénétration coloniale française à la fin du XIXe siècle ?",
+    "r": "Le roi Béhanzin"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quel roi autorise les Français à s'établir à Cotonou en 1863 ?",
+    "r": "Le roi Glélé"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Avec quel royaume côtier la France signe-t-elle un premier protectorat en 1863 ?",
+    "r": "Le royaume de Porto-Novo"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quel roi de Porto-Novo est associé au premier protectorat français de 1863 ?",
+    "r": "Le roi Toffa (Toffa 1er)"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Au XIXe siècle, quelle activité économique majeure contribue à la puissance du royaume de Dahomey dans ses relations avec les Européens ?",
+    "r": "Le commerce des esclaves"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Dans quel siècle le royaume de Dahomey se consolide-t-il comme puissance régionale ?",
+    "r": "Au XVIIe siècle"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "À quelle date le Dahomey accède-t-il à l'indépendance vis-à-vis de la France ?",
+    "r": "Le 1er août 1960"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quel est le premier président de la République du Dahomey après l'indépendance ?",
+    "r": "Hubert Maga"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "En quelle année le nom du pays passe-t-il officiellement de « Dahomey » à « République populaire du Bénin » ?",
+    "r": "En 1975"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Sous quel président le Dahomey devient-il la République populaire du Bénin ?",
+    "r": "Sous Mathieu Kérékou"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Comment appelle-t-on la grande conférence tenue en février 1990 qui marque le tournant démocratique du Bénin ?",
+    "r": "La Conférence nationale des forces vives de la Nation"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Qui est le premier président du Bénin élu après la Conférence nationale ?",
+    "r": "Nicéphore Dieudonné Soglo"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quel président a dirigé le Bénin de 2006 à 2016 ?",
+    "r": "Boni Yayi"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quelle est la date de l'indépendance du Bénin ?",
+    "r": "1er août 1960"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Que se passe-t-il le 26 octobre 1972 dans l'histoire politique du Dahomey ?",
+    "r": "Un coup d'État militaire mené par Mathieu Kérékou"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quel texte fondamental adopté en décembre 1990 organise encore aujourd'hui la vie politique du Bénin ?",
+    "r": "La Constitution du 11 décembre 1990"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "À quelle organisation régionale d'Afrique de l'Ouest le Bénin appartient-il ?",
+    "r": "La CEDEAO"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quelle est la capitale politique du Bénin ?",
+    "r": "Porto-Novo"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quelle est la capitale économique du Bénin ?",
+    "r": "Cotonou"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Dans quel département se trouve Lokossa, siège de l'INSTI ?",
+    "r": "Le département du Mono"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quelle ressource agricole, appelée « or blanc », est l'une des plus importantes du Bénin ?",
+    "r": "Le coton"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quel grand fleuve coule du Nord au Sud du Bénin ?",
+    "r": "L'Ouémé"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quel pays d'Afrique de l'Ouest a obtenu son indépendance le 2 octobre 1958, premier pays francophone ?",
+    "r": "La Guinée"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quelle est la capitale du Nigeria, voisin du Bénin ?",
+    "r": "Abuja"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quel pays africain est le premier à obtenir son indépendance en 1957 ?",
+    "r": "Le Ghana"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quelle est la capitale de la France, ancien colonisateur du Bénin ?",
+    "r": "Paris"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quelle ressource minière domine l'économie de l'Afrique du Sud ?",
+    "r": "L'or"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quelle est la capitale du Ghana ?",
+    "r": "Accra"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quel grand résistant africain de l'Ouest a lutté pendant près de 20 ans contre les Français et les Britanniques, fondant l'empire du Wassoulou (Guinée, Mali, Côte d'Ivoire actuels) ?",
+    "r": "Samori Touré"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quelle est la plus grande réserve minérale d'Afrique (en pourcentage mondial) ?",
+    "r": "Les minerais (30% des réserves mondiales)"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quelle est la capitale du Togo, voisin du Bénin ?",
+    "r": "Lomé"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quels sont les pays limitrophes du Bénin ?",
+    "r": "Burkina Faso, Niger, Nigeria, Togo"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quelle ressource minière est exploitée à Perma et Natitingou au Bénin ?",
+    "r": "Le calcaire"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quel climat caractérise la majeure partie du Bénin méridional ?",
+    "r": "Climat tropical humide"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quel parc national au Nord du Bénin est riche en faune ?",
+    "r": "Le Parc Pendjari ou le complexe W"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quelle est la capitale de l'Algérie ?",
+    "r": "Alger"
+  },
+  {
+    "cat": "Histoire et Géographie",
+    "q": "Quel pays d'Afrique produit le plus de cacao au monde ?",
+    "r": "La Côte d'Ivoire"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "En quelle année le téléphone a-t-il été inventé et par qui ?",
+    "r": "En 1876 par Alexander Graham Bell"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quel matériau est à la base des composants électroniques modernes ?",
+    "r": "Le silicium"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Comment les ordinateurs communiquent-ils sur Internet à l'échelle mondiale ?",
+    "r": "Grâce à la commutation de paquets"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Qui a inventé l'imprimerie moderne et en quelle année ?",
+    "r": "Johannes Gutenberg vers 1450"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quelle innovation industrielle introduite en 1913 a transformé la production de masse ?",
+    "r": "La chaîne de montage (Henry Ford)"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "À quoi sert un microprocesseur dans un appareil électronique ?",
+    "r": "À traiter les instructions"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Pourquoi l'énergie solaire est-elle très utilisée en Afrique ?",
+    "r": "À cause de l'ensoleillement abondant"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quel dispositif transforme l'énergie mécanique en énergie électrique ?",
+    "r": "L'alternateur"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Grâce à quelle technologie peut-on se localiser sur Terre ?",
+    "r": "Le GPS"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quand Internet est-il apparu officiellement ?",
+    "r": "En 1969 avec le projet ARPANET"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quel scientifique africain a marqué l'histoire du calcul intensif moderne ?",
+    "r": "Philip Emeagwali (Nigeria, 1989)"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Comment un système d'exploitation facilite-t-il l'utilisation d'un ordinateur ?",
+    "r": "En gérant le matériel et les logiciels"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quelle invention récente permet de conserver les vaccins en zones rurales africaines ?",
+    "r": "Le réfrigérateur solaire"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quel principe physique découvert par Archimède explique la flottabilité ?",
+    "r": "La poussée d'Archimède (IIIe siècle av. J.-C.)"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Dans quel but les serveurs informatiques sont-ils utilisés ?",
+    "r": "Pour stocker et gérer les données"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quel inventeur africain recycle les déchets électroniques en imprimantes 3D ?",
+    "r": "Afate Gnikou (Togo)"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "À quoi sert la cybersécurité dans le monde numérique actuel ?",
+    "r": "À protéger les données et systèmes"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Comment l'intelligence artificielle améliore-t-elle la médecine moderne ?",
+    "r": "En facilitant le diagnostic"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quelle innovation permet l'enseignement à distance aujourd'hui ?",
+    "r": "Les plateformes numériques"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Qui utilise les drones médicaux en Afrique et dans quel objectif ?",
+    "r": "Le Rwanda pour livrer du sang"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quelle initiative technologique est utilisée dans l'agriculture béninoise ?",
+    "r": "L'irrigation solaire"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quand l'énergie solaire a-t-elle commencé à se développer au Bénin ?",
+    "r": "À partir des années 2010"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Comment les feux tricolores intelligents améliorent-ils la circulation ?",
+    "r": "En s'adaptant au flux des véhicules"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quel outil permet de mesurer une grandeur physique ?",
+    "r": "Le capteur"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quelle invention africaine a révolutionné les services financiers mobiles ?",
+    "r": "M-Pesa (Kenya, 2007)"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Dans quel domaine la robotique est-elle la plus utilisée ?",
+    "r": "L'industrie"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Comment le cloud computing facilite-t-il l'accès aux données ?",
+    "r": "Par le stockage en ligne"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quelle innovation africaine améliore l'accès à l'eau potable ?",
+    "r": "Les filtres à eau communautaires"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quel domaine scientifique étudie la production de l'électricité ?",
+    "r": "L'électrotechnique"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quand le moteur à combustion interne a-t-il été inventé ?",
+    "r": "Vers 1876 (Nikolaus Otto)"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Qui accompagne les startups technologiques en Afrique ?",
+    "r": "Les hubs technologiques"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Comment les ondes électromagnétiques sont-elles utilisées ?",
+    "r": "Pour la communication sans fil"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quelle initiative béninoise développe l'électricité en milieu rural ?",
+    "r": "Les mini-centrales solaires"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Que signifie l'expression \"Internet des objets\" ?",
+    "r": "La connexion des objets entre eux"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quel inventeur africain est connu pour l'innovation frugale ?",
+    "r": "William Kamkwamba (Malawi)"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Comment l'agriculture de précision améliore-t-elle les rendements ?",
+    "r": "En optimisant les ressources"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quelle solution technologique réduit la pollution urbaine ?",
+    "r": "Les transports électriques"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quel concept désigne une innovation simple et accessible ?",
+    "r": "L'innovation frugale"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quel est l'avantage principal des inventions africaines locales ?",
+    "r": "Leur adaptation au terrain"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Comment les énergies renouvelables renforcent-elles l'autonomie africaine ?",
+    "r": "En réduisant la dépendance extérieure"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Que désigne la notion de fracture numérique ?",
+    "r": "L'inégalité d'accès aux technologies"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quel danger environnemental posent les déchets électroniques ?",
+    "r": "La pollution toxique"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quel instrument permet d'observer l'invisible à l'œil nu ?",
+    "r": "Le microscope"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Dans quel domaine intervient le génie mécanique ?",
+    "r": "La conception des machines"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Comment l'automatisation transforme-t-elle le monde du travail ?",
+    "r": "En modifiant les métiers"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quel rôle joue l'éthique dans le développement technologique ?",
+    "r": "Encadrer l'usage des innovations"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quelle innovation africaine facilite l'apprentissage en zones sans électricité ?",
+    "r": "Les tablettes solaires"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quand la batterie rechargeable a-t-elle été inventée ?",
+    "r": "En 1859 par Gaston Planté"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Comment les bases de données améliorent-elles la santé publique ?",
+    "r": "En facilitant le suivi médical"
+  },
+  {
+    "cat": "Sciences et Technologies",
+    "q": "Quelle qualité est essentielle chez un inventeur ?",
+    "r": "La créativité"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel pays africain a remporté la CAN 2021 en football ?",
+    "r": "Sénégal"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel pays africain a organisé la Coupe du Monde de football 2010 ?",
+    "r": "Afrique du Sud"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel pays africain domine traditionnellement le basket-ball masculin en Afrique ?",
+    "r": "Tunisie"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel pays africain est une grande nation de la pétanque mondiale ?",
+    "r": "Madagascar"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel joueur africain détient le record de Ballons d'Or africains ?",
+    "r": "Samuel Eto'o"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel pays africain a atteint les demi-finales de la Coupe du Monde 2022 ?",
+    "r": "Maroc"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel pays africain a remporté la CAN 2019 ?",
+    "r": "Algérie"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel pays africain est régulièrement présent dans les compétitions internationales de tennis ?",
+    "r": "Afrique du Sud"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel pays africain est champion du monde de pétanque en 1999 et 2016 ?",
+    "r": "Madagascar"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel pays africain domine le volleyball masculin en Afrique ces dernières années ?",
+    "r": "Tunisie"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel pays africain est le plus titré à l'Afro-basket masculin ?",
+    "r": "Égypte"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel pays africain est une référence africaine en tennis de table ?",
+    "r": "Nigeria"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel pays africain a remporté le plus de Coupes d'Afrique des Nations (football) ?",
+    "r": "Égypte"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel pays africain est reconnu pour ses performances en athlétisme de fond ?",
+    "r": "Kenya"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel sport de précision a offert plusieurs titres mondiaux à l'Afrique ?",
+    "r": "La pétanque"
+  },
+  {
+    "cat": "Sports",
+    "q": "Comment s'appelle l'équipe nationale de football du Bénin ?",
+    "r": "Les Guépards du Bénin"
+  },
+  {
+    "cat": "Sports",
+    "q": "Comment s'appelle le championnat national de football du Bénin ?",
+    "r": "La Super Ligue Pro"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel club est actuellement triple champion du championnat béninois de football ?",
+    "r": "Coton FC"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel sport a fait du Bénin un champion du monde ?",
+    "r": "Le Scrabble"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quelle discipline sportive a offert au Bénin sa première médaille aux Jeux Africains ?",
+    "r": "L'athlétisme"
+  },
+  {
+    "cat": "Sports",
+    "q": "En quelle année le Bénin a-t-il participé pour la première fois à une CAN ?",
+    "r": "2004"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel stade est le principal stade du Bénin ?",
+    "r": "Stade de l'Amitié Général Mathieu Kérékou"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quelle ville abrite le stade Charles de Gaulle ?",
+    "r": "Porto-Novo"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel club béninois est surnommé les \"Oranges et Noirs\" ?",
+    "r": "Dragons FC"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel sport collectif est le plus pratiqué au Bénin ?",
+    "r": "Le football"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel club béninois est basé à Parakou ?",
+    "r": "Buffles FC"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel club béninois de football Féminin est basé à Lokossa ?",
+    "r": "Vigueur FC"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel pays a éliminé le Bénin en quart de finale de la CAN 2019 ?",
+    "r": "Sénégal"
+  },
+  {
+    "cat": "Sports",
+    "q": "Au cours de quelle saison Loto Popo a gagné le championnat Béninois ?",
+    "r": "Saison 2020-2021"
+  },
+  {
+    "cat": "Sports",
+    "q": "Lors des championnats universitaire 2025 à quelle phase l'équipe de l'Insti Lokossa a été tenu en échec ?",
+    "r": "Demi-Finale"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quelle est l'équipe la plus titrée du championnat Béninois ?",
+    "r": "As Dragons de l'Ouémé"
+  },
+  {
+    "cat": "Sports",
+    "q": "Qui a marqué le premier but béninois à la dernière CAN auquel le Bénin a participé ?",
+    "r": "Yoan Roche (Contre le Botswana)"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quelle est l'équipe championne en titre du championnat Masculin de football Bénin ?",
+    "r": "Dadjè FC"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quelle est l'équipe championne en titre du championnat de basketball béninois ?",
+    "r": "Élan Coton BBC"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quelle est l'équipe championne en titre du championnat Féminin de football Bénin ?",
+    "r": "Sam Nelly FC"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel est le joueur Béninois ayant participé à la CAN2025 qui évolue a ASEC Mimosas ?",
+    "r": "Romaric Amoussoun"
+  },
+  {
+    "cat": "Sports",
+    "q": "Au cours de quelle saison Vigueur FC de Lokossa à rejoint la D1 Féminine ?",
+    "r": "Saison 2021-2022"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel pays a remporté la Coupe du Monde de football 2018 ?",
+    "r": "France"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quelle équipe est championne du monde de football masculin actuellement ?",
+    "r": "Argentine"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel tournoi de tennis se joue sur terre battue ?",
+    "r": "Roland-Garros"
+  },
+  {
+    "cat": "Sports",
+    "q": "Qui est le meilleur buteur de l'histoire de la Coupe du Monde ?",
+    "r": "Miroslav Klose"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quelle est la ligue de basket la plus prestigieuse au monde ?",
+    "r": "La NBA"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel club est surnommé \"Les Red Devils\" ?",
+    "r": "Manchester United"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel sport utilise un palet ?",
+    "r": "Le hockey sur glace"
+  },
+  {
+    "cat": "Sports",
+    "q": "Combien de points rapporte une victoire en Formule 1 ?",
+    "r": "25 points"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quelle écurie est la plus titrée en Formule 1 ?",
+    "r": "Ferrari"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel club joue au stade Camp Nou ?",
+    "r": "FC Barcelone"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel nageur détient le record du plus grand nombre de médailles olympiques ?",
+    "r": "Michael Phelps"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel sport utilise les termes \"ace\" et \"break\" ?",
+    "r": "Le tennis"
+  },
+  {
+    "cat": "Sports",
+    "q": "Quel est le plus grand derby d'Espagne ?",
+    "r": "El Clásico (Real Madrid - FC Barcelone)"
+  }
 ];
 
     const container = document.getElementById('questions-container');
